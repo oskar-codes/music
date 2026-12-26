@@ -60,6 +60,8 @@ Intervals can also extend to above an octave, where the scale degree continues a
 ### Inversions
 _Inverting_ an interval means taking the lower note of the interval and moving it up by an octave. This produces another interval. For example let's consider the interval between $\text{C}$ and $\text{E}$. It forms a major third, because they are 4 semitones apart. Now inverting this interval would mean taking the lower note, e.g. $\text{C}$, and putting it one octave above. This leads to a minor sixth, because there are 8 semitones between $\text{E}$ and the $\text{C}$ an octave above.
 
+Below are all the intervals within an octave, and their corresponding inversions.
+
 <table>
   <thead>
     <tr>

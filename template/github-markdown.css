@@ -1393,7 +1393,7 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   align-items: center;
 }
 
-.piano > p {
+.figure-label {
   color: var(--fgColor-muted);
   text-align: center;
 }

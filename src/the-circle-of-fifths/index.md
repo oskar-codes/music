@@ -20,7 +20,7 @@ For the moment, the above arrangement doesn't look like much, but observe what h
 The highlighted notes form a contiguous section of the circle. This is true for any diatonic scale: all notes of a diatonic scale will always form a contiguous section of 7 notes on the circle of fifths. If we consider the qualities of the chords formed on each scale degree, we get the following pattern, going clockwise: major → major → major → minor → minor → minor → diminished.
 
 > [!NOTE]
-> Remember how notes of a scale were called scale _degrees_ ? That terminology makes total sense when viewing a scale from the perspective of the circle of fifths.
+> Remember how notes of a scale were called scale [_degrees_](../where-the-theory-starts#scale-degrees) ? That terminology makes total sense when viewing a scale from the perspective of the circle of fifths.
 
 Now let's add to the circle the relative minor tonics of each major tonic. As seen previously, the tonic of minor scale is always located 3 semitones below the tonic of its relative major scale. Thus, adding them results in this:
 
@@ -29,10 +29,10 @@ Now let's add to the circle the relative minor tonics of each major tonic. As se
 
 The highlighted notes in blue form the $\text{A}$ minor scale, which is the relative minor of $\text{C}$ major, highlighted in green. Notice how the minor scale is offset by three degrees.
 
-Conceptually, the circle of fifths can be used to determine which notes sound consonant together. Notes that are close to each other on the circle will tend to sound good together, while notes that are far apart will tend to sound dissonant. The pentatonic scale makes use of this and removes from the major scale the two notes that are the furthest apart: $\text{F}$ and $\text{B}$ (which is in the case of $\text{C}$ major, but they are the fourth and seventh scale degrees). Note that these are on opposite sides of the circle, and form a tritone which is considered the most dissonant interval. This enables the pentatonic scale to sound "smoother" and without tension. The $\text{C}$ major pentatonic scale is the following.
+Conceptually, the circle of fifths can be used to determine which notes sound consonant together. Notes that are close to each other on the circle will tend to sound good together, while notes that are far apart will tend to sound dissonant. The pentatonic scale makes use of this and removes from the major scale the two notes that are the furthest apart: $\text{F}$ and $\text{B}$ in the case of $\text{C}$ major as shown below. Note that these are on opposite sides of the circle, and form a tritone which is considered the most dissonant interval. This enables the pentatonic scale to sound "smoother" and without tension. Below is shown the $\text{C}$ major pentatonic scale. Notice how $\text{F}$ and $\text{B}$ are the extremities of the $\text{C}$ major scale, and form a tritone because they are on opposite sides of the circle.
 
 > [!COF]
-> { "highlightedNotes": [0, 1, 2, 3, 4] }
+> { "highlightedNotes": [0, 1, 2, 3, 4], "connectingLines": [[5, 11]] }
 
 Consider each scale degree of a major scale and the quality of the chord formed on it. With the exception of diminished (seventh scale degree), if we construct each corresponding major or minor pentatonic scale, it will be contained in the overall (non-pentatonic) scale. For example, $\text{G}$ major pentatonic or $\text{D}$ minor pentatonic are both contained in $\text{C}$ major.
 

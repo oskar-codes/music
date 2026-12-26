@@ -6,7 +6,7 @@ A _Scale_ is a set of notes between one note and its octave. A scale can contain
 > [!PIANO]
 > {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The 12 notes of the Chromatic scale"}
 
-The 7 white notes ($\text{C}$, $\text{D}$, $\text{E}$, $\text{F}$, $\text{G}$, $\text{A}$ and $\text{B}$) form what is known as a major scale. More specifically, this set of notes is the $\textbf{C}$ major scale. Note that this specific set of notes was originally exists because "they sound good together", but this can also be explained using the [circle of fifths](../the-circle-of-fifths/index.md).
+The 7 white notes ($\text{C}$, $\text{D}$, $\text{E}$, $\text{F}$, $\text{G}$, $\text{A}$ and $\text{B}$) form what is known as a major scale. More specifically, this set of notes is the $\textbf{C}$ major scale. Note that this specific set of notes originally exists because "they sound good together", but the reason for this can also be explained using the [circle of fifths](../the-circle-of-fifths/index.md).
 
 ### Scales as interval sets
 A scale can be defined as a set of notes, but it is generally more useful to see it as a set of intervals. That way, one can [transpose](../the-building-blocks/index.md#transposition) the intervals to any tonic, and obtain the corresponding scale.
@@ -31,9 +31,9 @@ For example, here is the $\text{C}$ minor scale:
 > [!PIANO]
 > {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "G#4", "A#4", "C5"]}
 
-As you might have noticed, it contains the same notes as in the $\text{E}\flat$ major scale. Hence, we say that the scales $\text{C}$ minor and $\text{E}\flat$ major are enharmonically equivalent. Moreover, we say that $\text{C}$ is the _relative minor_ of $\text{E}\flat$ and $\text{E}\flat$ is the _relative major_ of $\text{C}$.
+As you might have noticed, it contains the same notes as in the $\text{E}\flat$ major scale. Hence, we say that the scales $\text{C}$ minor and $\text{E}\flat$ major are enharmonically equivalent. Moreover, we say that $\text{C}$ minor is the _relative minor_ of $\text{E}\flat$ major and $\text{E}\flat$ major is the _relative major_ of $\text{C}$.
 
-We also say that the $\text{C}$ minor scale is the _parallel minor_ of the $\text{C}$ major scale, because they share the same tonic.
+We also say that $\text{C}$ minor is the _parallel_ minor of the $\text{C}$ major scale, because they share the same tonic.
 
 ### The harmonic minor scale
 The harmonic minor scale is the same as the minor scale, but with a _raised_ seventh scale degree. In $\text{C}$ minor, the seventh is $\text{B}\flat$, whereas in $\text{C}$ harmonic minor, the seventh is $\text{B}$.
