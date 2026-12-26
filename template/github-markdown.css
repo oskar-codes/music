@@ -1454,6 +1454,38 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   height: 100%;
 }
 
+.glossary {
+  margin: 20px auto;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.glossary .row {
+  display: flex;
+  gap: 20px;
+}
+
+.glossary .entry {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid var(--borderColor-muted);
+  flex: 1;
+}
+
+.glossary .entry h3 {
+  margin: 0;
+}
+
+.glossary .entry p {
+  margin: 0;
+  color: var(--fgColor-muted);
+}
+
 @media (prefers-color-scheme: light) {
   .circle-of-fifths circle {
     stroke: black !important;

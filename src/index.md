@@ -57,3 +57,6 @@ Note that I am in no way a musical expert and I have no formal education in musi
 ### [V. Putting it together](putting-it-together/index.md)
 - [Chord progressions](putting-it-together/index.md#chord-progressions)
 - [Chord voicings](putting-it-together/index.md#chord-voicings)
+
+
+## [Glossary](glossary/index.md)

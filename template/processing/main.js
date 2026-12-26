@@ -330,6 +330,45 @@
         }
       }
     },
+
+    async createGlossary() {
+      const glossaries = document.querySelectorAll('div.glossary');
+      if (!glossaries.length) return;
+
+      const data = await fetch('/music/data/glossary.json');
+      const entries = await data.json();
+      entries.sort((a, b) => a.name.localeCompare(b.name));
+
+      // Group entries in pairs, one pair per row
+      const rows = [];
+      for (let i = 0; i < entries.length; i += 2) {
+        rows.push(entries.slice(i, i + 2));
+      }
+
+      const html = rows.map(row => `
+        <div class="row">
+          ${
+            row.map(({ name, definition }) => `
+              <div class="entry">
+                <h3>${name}</h3>
+                <p>${definition}</p>
+              </div>
+            `).join('')
+          }
+          ${
+            // Keep a lone last entry at half width
+            row.length === 1 ? '<div style="flex: 1;"></div>' : ''
+          }
+        </div>
+      `).join('');
+
+      for (const glossary of glossaries) {
+        glossary.innerHTML = html;
+      }
+
+      processes.setHeaderIds();
+    },
+
     
     setHeaderIds() {
       const headers = document.querySelectorAll('h1,h2,h3,h4,h5,h6');
