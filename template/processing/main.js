@@ -5,6 +5,9 @@
     Object.values(processes).forEach(p => p());
   });
   
+  // Turn a title into an id usable in links
+  const slugify = text => text.toLowerCase().replace(/ /g, '-').replace(/[^a-z0-9-]/g, '');
+
   const processes = {
     setHtmlLinks() {
       const links = document.querySelectorAll('a');
@@ -339,41 +342,41 @@
       const entries = await data.json();
       entries.sort((a, b) => a.name.localeCompare(b.name));
 
-      // Group entries in pairs, one pair per row
-      const rows = [];
-      for (let i = 0; i < entries.length; i += 2) {
-        rows.push(entries.slice(i, i + 2));
-      }
-
-      const html = rows.map(row => `
-        <div class="row">
-          ${
-            row.map(({ name, definition }) => `
-              <div class="entry">
-                <h3>${name}</h3>
-                <p>${definition}</p>
-              </div>
-            `).join('')
-          }
-          ${
-            // Keep a lone last entry at half width
-            row.length === 1 ? '<div style="flex: 1;"></div>' : ''
-          }
-        </div>
-      `).join('');
+      const html = `
+        <table>
+          <thead>
+            <tr><th>Term</th><th>Definition</th></tr>
+          </thead>
+          <tbody>
+            ${
+              entries.map(({ name, definition }) => `
+                <tr id="${slugify(name)}">
+                  <td><strong>${name}</strong></td>
+                  <td>${definition}</td>
+                </tr>
+              `).join('')
+            }
+          </tbody>
+        </table>
+      `;
 
       for (const glossary of glossaries) {
         glossary.innerHTML = html;
       }
 
-      processes.setHeaderIds();
+      // MathJax may have typeset the page before the entries were inserted.
+      // If it hasn't loaded yet, it will pick them up in its initial pass.
+      if (window.MathJax?.startup?.promise) {
+        await MathJax.startup.promise;
+        await MathJax.typesetPromise([...glossaries]);
+      }
     },
 
     
     setHeaderIds() {
       const headers = document.querySelectorAll('h1,h2,h3,h4,h5,h6');
       for (const header of headers) {
-        header.id = header.textContent.toLowerCase().replace(/ /g, '-').replace(/[^a-z0-9-]/g, '');
+        header.id = slugify(header.textContent);
       }
     }
   }
