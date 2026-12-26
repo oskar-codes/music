@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Accidentals",
+    "definition": "An alteration of a given pitch. The most common accidentals are sharpened ($\\sharp$) or flattened ($\\flat$) notes, but there are also double sharps (𝄪) and double flats (𝄫), or even semisharps and semiflats."
+  },
+  {
+    "name": "Augmented",
+    "definition": "If referring to a tone or note, an augmented tone is a sharpened tone, usually used when talking about scale degrees For example in $\\text{C}$ major, the augmented fourth is $\\text{F}\\sharp$. If referring to a chord, an augmented chord is a triad with a major third and an augmented fifth."
+  },
+  {
+    "name": "Bass note",
+    "definition": "Another term for the root note of a chord, usually the lowest note."
+  },
+  {
+    "name": "Chord",
+    "definition": "A set of notes usually played together, forming a harmonic context."
+  },
+  {
+    "name": "Chord tones",
+    "definition": "The individual notes of a chord. For example, the chord tones of $\\text{C}$ dominant 7th are $\\text{C}$, $\\text{E}$, $\\text{G}$ and $\\text{B}\\flat$"
+  },
+  {
+    "name": "Chromatic",
+    "definition": "The chromatic scale refers to the set of 12 pitches within an octave, where the interval between two adjacent notes is a semitone. More generally, chromaticism refers to the use of non-diatonic tones."
+  },
+  {
+    "name": "Circle of fifths",
+    "definition": "A system organizing the 12 pitches of the chromatic scale in a circle, in ascending perfect fifths going clockwise. Since the inversion of a perfect fifth is a perfect fourth, moving counter-clockwise on the circle ascends in fourths. It is heavily used to explain harmony."
+  },
+  {
+    "name": "Consonance",
+    "definition": "The quality of a sound that is considered stable and pleasing to the ear, typically associated with intervals close to each other on the circle of fifths. For example, a perfect fifth is considered consonant."
+  },
+  {
+    "name": "Context",
+    "definition": "The musical environment in which a note, chord, or phrase occurs. For example, a note may be considered consonant in one context and dissonant in another, depending on the surrounding harmonies."
+  },
+  {
+    "name": "Diatonic",
+    "definition": "Refers to a contiguous set of 7 notes along the circle of fifths. Thus, the major scale and all of its modes are diatonic scales, whereas the harmonic minor scale or the augmented scale are non-diatonic. For example, the notes $\\text{C}$, $\\text{D}$, $\\text{E}$, $\\text{F}$, $\\text{G}$, $\\text{A}$ and $\\text{B}$ are diatonic to the key of $\\text{C}$ major, but the note $\\text{F}\\sharp$ is not."
+  },
+  {
+    "name": "Diminished",
+    "definition": "For a note, it refers to the flattening of that note, i.e. moving it one semitone below. Diminishing a tone also implies that the original tone is not played together with the diminished one, e.g. the tone has \"moved\". When referring to a chord, a diminished chord is a chord with a diminished third and a diminished fifth."
+  },
+  {
+    "name": "Dissonance",
+    "definition": "The quality of a sound that is considered unstable and harsh to the ear, typically associated with intervals far apart on the circle of fifths. For example, a tritone is considered dissonant."
+  },
+  {
+    "name": "Enharmonic equivalence",
+    "definition": "Two musical expressions are called enharmonically equivalent if they refer to the same note, chord or scale. For example, $\\text{F}\\sharp$ and $\\text{G}\\flat$ are enharmonically equivalent, and $\\text{C}$ phrygian dominant and $\\text{F}$ minor harmonic are enharmonically equivalent."
+  },
+  {
+    "name": "Equal temperament",
+    "definition": "A musical temperament in which all intervals are equal, in order to generate an even division of the octave. In the chromatic scale, the ratio of semitones is thus $\\sqrt[12]{2}\\approx1.05946$ in equal temperament."
+  },
+  {
+    "name": "Flat",
+    "definition": "Refers to a note that is one semitone lower than its natural pitch. For example, $\\text{B}\\flat$ is a flattened note, while $\\text{B}$ is its natural counterpart."
+  },
+  {
+    "name": "Fully-diminished",
+    "definition": "Most often refers to the fully-diminished chord, a tetrad formed by 4 ascending thirds. An interesting property is that there only exists 3 fully diminished chords in the chromatic scale, each of them having 4 inversions, thus covering all 12 pitches."
+  },
+  {
+    "name": "Half step or Semitone",
+    "definition": "The smallest interval in Western music, equal to one twelfth of an octave. For example, the interval between $\\text{C}$ and $\\text{C}\\sharp$ is called a half step or a semitone."
+  },
+  {
+    "name": "Half-diminished",
+    "definition": "Most often refers to the half-diminished chord, a tetrad formed by a minor third, a diminished fifth and a minor seventh. It is also called a minor 7 flat 5 chord. It naturally occurs in diatonic scales, for instance as the seventh degree in the ionian mode."
+  },
+  {
+    "name": "Harmonic minor scale",
+    "definition": "A natural minor scale with a raised 7th degree. Its main purpose is to increase tension and release when playing a perfect $\\text{V}-\\text{I}$ cadence, as its 5th degree has a major third meaning it becomes a dominant chord instead of a minor one."
+  },
+  {
+    "name": "Interval",
+    "definition": "The distance between two notes, measured in semitones. For example, the interval between $\\text{C}$ and $\\text{E}$ is a major third, which is 4 semitones apart."
+  },
+  {
+    "name": "Inversion",
+    "definition": "A chord is said to be inverted when its root note is not the lowest note. For example, a $\\text{C}$ major triad in root position has $\\text{C}$ as the lowest note, while its first inversion has $\\text{E}$ as the lowest note and its second inversion has $\\text{G}$ as the lowest note. Inversions can also be considered as slash chords. Intervals can also be inverted, for example a major third inverts to a minor sixth."
+  },
+  {
+    "name": "Just intonation",
+    "definition": "A tuning system in which intervals are exact ratios of small integers, such as $3/2$ for a perfect fifth and $5/4$ for a major third. These intervals sound pure, but they cannot all be pure at once with a fixed set of 12 notes per octave, so some intervals and keys sound out of tune. It is therefore mostly used by flexible-pitch ensembles such as choirs and string quartets. Unlike a temperament, it does not deliberately alter pure intervals to work around this problem."
+  },
+  {
+    "name": "Key",
+    "definition": "A key represents the most common pitches and the center of stability in a piece. It is made up of two components: a tonic and a mode. The mode may be any pattern of ascending pitches, including diatonic modes. When left unspecified, the mode is usually major."
+  },
+  {
+    "name": "Key signature",
+    "definition": "The set of sharps or flats that define a specific key. For instance, $\\text{E}\\flat$ major has 3 flats, on $\\text{E}$, $\\text{A}$ and $\\text{B}$."
+  },
+  {
+    "name": "Major",
+    "definition": "When referring to the interval, it is the interval formed with 4 semitones. When referring to the chord, it is the chord formed with a root, a major third, and a perfect fifth. When referring to a scale, it is the Ionian mode of the diatonic scale, formed by the ascending pattern of intervals: $\\text{W}$ - $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$ - $\\text{W}$ - $\\text{H}$."
+  },
+  {
+    "name": "Major scale",
+    "definition": "A diatonic scale formed by the ascending pattern of intervals: $\\text{W}$ - $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$ - $\\text{W}$ - $\\text{H}$. For example, the $\\text{C}$ major scale is made up of the notes: $\\text{C}$, $\\text{D}$, $\\text{E}$, $\\text{F}$, $\\text{G}$, $\\text{A}$ and $\\text{B}$. The major scale is also called the Ionian mode."
+  },
+  {
+    "name": "Melodic minor scale",
+    "definition": "A minor scale with a raised sixth and seventh degree. Enharmonically equivalent to Major flat 3 or Dorian sharp seventh."
+  },
+  {
+    "name": "Minor",
+    "definition": "When referring to the interval, it is the interval formed with 3 semitones. When referring to the chord, it is the chord formed with a root, a minor third, and a perfect fifth. When referring to a scale, it is the Aeolian mode of the diatonic scale, formed by the ascending pattern of intervals: $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$."
+  },
+  {
+    "name": "Minor scale",
+    "definition": "A diatonic scale formed by the ascending pattern of intervals: $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$. For example, the $\\text{C}$ minor scale is made up of the notes: $\\text{C}$, $\\text{D}$, $\\text{E}\\flat$, $\\text{F}$, $\\text{G}$, $\\text{A}\\flat$ and $\\text{B}\\flat$. The minor scale is also called the Aeolian mode."
+  },
+  {
+    "name": "Mode",
+    "definition": "Modes use the same set of notes as the major scale, in the same order, but starting from one of its seven degrees which becomes its tonic. Thus, there are seven modes of the diatonic scale for each scale degree: $\\text{I}$: Ionian (major), $\\text{II}$: Dorian, $\\text{III}$: Phrygian, $\\text{IV}$: Lydian, $\\text{V}$: Mixolydian, $\\text{VI}$: Aeolian (minor), $\\text{VII}$: Locrian."
+  },
+  {
+    "name": "Modifier",
+    "definition": "Augmented and diminished are modifiers of a note. They respectively raise or lower the note by a semitone."
+  },
+  {
+    "name": "Musical temperament",
+    "definition": "A system of tuning in which the octave is divided into a specific number of equal parts. The most common temperament is the equal temperament, in which the octave is divided into 12 equal semitones."
+  },
+  {
+    "name": "Octave",
+    "definition": "An interval of 12 semitones is called an octave. Thus, when going up the chromatic scale, notes repeat at every octave."
+  },
+  {
+    "name": "Outside line",
+    "definition": ""
+  },
+  {
+    "name": "Parallel minor/major",
+    "definition": "Refers to the minor or major scale that shares the same tonic as a given major or minor scale. For example, $\\text{C}$ major and $\\text{C}$ minor are parallel scales."
+  },
+  {
+    "name": "Pentatonic",
+    "definition": ""
+  },
+  {
+    "name": "Perfect",
+    "definition": ""
+  },
+  {
+    "name": "Quality",
+    "definition": ""
+  },
+  {
+    "name": "Raised degree",
+    "definition": ""
+  },
+  {
+    "name": "Relative minor/major",
+    "definition": ""
+  },
+  {
+    "name": "Root",
+    "definition": ""
+  },
+  {
+    "name": "Rootless voicing",
+    "definition": ""
+  },
+  {
+    "name": "Scale",
+    "definition": ""
+  },
+  {
+    "name": "Scale degree",
+    "definition": ""
+  },
+  {
+    "name": "Seventh chord",
+    "definition": ""
+  },
+  {
+    "name": "Sharp",
+    "definition": ""
+  },
+  {
+    "name": "Slash chord",
+    "definition": ""
+  },
+  {
+    "name": "Tertian chord",
+    "definition": ""
+  },
+  {
+    "name": "Tetrad",
+    "definition": ""
+  },
+  {
+    "name": "Tonic",
+    "definition": ""
+  },
+  {
+    "name": "Transposition",
+    "definition": ""
+  },
+  {
+    "name": "Triad",
+    "definition": ""
+  },
+  {
+    "name": "Tritone",
+    "definition": ""
+  },
+  {
+    "name": "Whole step or Whole tone",
+    "definition": ""
+  }
+]
