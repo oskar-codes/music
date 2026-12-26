@@ -19,13 +19,6 @@
         }
       }
     },
-    
-    setHeaderIds() {
-      const headers = document.querySelectorAll('h1,h2,h3,h4,h5,h6');
-      for (const header of headers) {
-        header.id = header.textContent.toLowerCase().replace(/ /g, '-').replace(/[^a-z0-9-]/g, '');
-      }
-    },
 
     setPianos() {
       let index = 0;
@@ -56,6 +49,7 @@
         container.appendChild(div);
         if (label) {
           const p = document.createElement('p');
+          p.className = 'figure-label';
           p.textContent = label;
           container.appendChild(p);
         }
@@ -116,7 +110,8 @@
           showSeparators = true,
           showRelativeMinors = false,
           connectingLines = [],
-          showKeySignatures = false
+          showKeySignatures = false,
+          label = ""
         } = dataText ? JSON.parse(dataText) : {};
 
         const cx = width / 2;
@@ -142,9 +137,10 @@
         blockquote.outerHTML = `
           <div class="circle-of-fifths">
             <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="white" stroke-width="2"/>
+              <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="#555264" stroke-width="2"/>
               <g fill="white" font-size="24" text-anchor="middle" dominant-baseline="middle">
                 ${
+                  // Notes around the circle
                   Array.from({length: 12}).map((_, i) => {
                     const angle = (i / 12) * 2 * Math.PI - Math.PI / 2;
                     const x = cx + (radius - noteRadius) * Math.cos(angle);
@@ -163,6 +159,12 @@
                       note = `\\text{${baseNote}}${modifier}`;
                     }
                     const isHighlighted = highlightedNotes.includes(i);
+
+                    
+
+                    // Compute font size based on the size of the circle
+                    const normalFontSize = Math.max(16, Math.min(24, radius / 10));
+                    const relativeFontSize = Math.max(12, Math.min(20, radius / 12));
 
                     let relativeMinor = "";
                     if (showRelativeMinors) {
@@ -185,9 +187,10 @@
                       }
                       const isRelHighlighted = highlightedRelativeMinors.includes(relMinorIndex);
 
+
                       relativeMinor = `
                         <foreignObject x="${relX - 30}" y="${relY - 20}" width="60" height="40" style="overflow: visible;">
-                          <div ${isRelHighlighted ? 'class="highlighted-note"' : ''} xmlns="http://www.w3.org/1999/xhtml" style="color: white; font-size: 20px; text-align: center;">
+                          <div ${isRelHighlighted ? 'class="highlighted-note"' : ''} xmlns="http://www.w3.org/1999/xhtml" style="color: white; font-size: ${relativeFontSize}px; text-align: center;">
                             $${relNote}$
                           </div>
                         </foreignObject>
@@ -196,7 +199,7 @@
 
                     return `
                       <foreignObject x="${x - 40}" y="${y - 20}" width="80" height="40" style="overflow: visible;">
-                        <div ${isHighlighted ? 'class="secondary-highlighted-note"' : ''} xmlns="http://www.w3.org/1999/xhtml" style="color: white; font-size: 24px; text-align: center;">
+                        <div ${isHighlighted ? 'class="secondary-highlighted-note"' : ''} xmlns="http://www.w3.org/1999/xhtml" style="color: white; font-size: ${normalFontSize}px; text-align: center;">
                           $${note}$
                         </div>
                       </foreignObject>
@@ -205,7 +208,9 @@
                   }).join('')
                 }
               </g>
-              ${showSeparators ? `
+              ${
+                // Separators between notes
+                showSeparators ? `
                 <g fill="white">
                   ${
                     Array.from({length: 6}).map((_, i) => {
@@ -214,13 +219,14 @@
                       const y1 = cy + (radius + 40) * Math.sin(angle);
                       const x2 = cx - (radius + 40) * Math.cos(angle);
                       const y2 = cy - (radius + 40) * Math.sin(angle);
-                      return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="white" stroke-width="2"/>`;
+                      return `<line stroke-linecap="round" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#4f4c5e" stroke-width="2"/>`;
                     }).join('')
                   }
                 </g>
               ` : ''}
               <g stroke="white" stroke-width="2">
                 ${
+                  // Lines connecting pairs of notes
                   connectingLines.map(pair => {
                     const [from, to] = pair;
                     const angleFrom = (from / 12) * 2 * Math.PI - Math.PI / 2;
@@ -235,13 +241,14 @@
                     const offsetX = 20 * Math.cos(lineAngle);
                     const offsetY = 20 * Math.sin(lineAngle);
 
-                    return `<line x1="${x1 + offsetX}" y1="${y1 + offsetY}" x2="${x2 - offsetX}" y2="${y2 - offsetY}"/>`;
+                    return `<line stroke-linecap="round" style="border-radius: 3px;" stroke-width="3" stroke="var(--piano-secondary-highlight-color)" x1="${x1 + offsetX}" y1="${y1 + offsetY}" x2="${x2 - offsetX}" y2="${y2 - offsetY}"/>`;
                   }).join('')
                 }
               </g>
-              </svg>
+            </svg>
             <div class="svg-container keys-container" style="width: ${width}px; height: ${height}px;">
               ${
+                // Key signatures around the circle
                 showKeySignatures ? Array.from({length: 12}).map((_, i) => {
                   const angle = (i / 12) * 2 * Math.PI - Math.PI / 2;
                   const x = cx + (radius + 30) * Math.cos(angle) - 30;
@@ -258,6 +265,7 @@
                 }).join('') : ''
               }
             </div>
+            ${label ? `<p class="figure-label">${label}</p>` : ''}
           </div>
         `;
 
@@ -320,6 +328,13 @@
             `
           }
         }
+      }
+    },
+    
+    setHeaderIds() {
+      const headers = document.querySelectorAll('h1,h2,h3,h4,h5,h6');
+      for (const header of headers) {
+        header.id = header.textContent.toLowerCase().replace(/ /g, '-').replace(/[^a-z0-9-]/g, '');
       }
     }
   }
