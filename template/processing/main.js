@@ -342,21 +342,39 @@
       const entries = await data.json();
       entries.sort((a, b) => a.name.localeCompare(b.name));
 
+      // Group entries by starting letter
+      const groups = {};
+      for (const entry of entries) {
+        const letter = entry.name[0].toUpperCase();
+        (groups[letter] ??= []).push(entry);
+      }
+
       const html = `
+        <p>
+          ${
+            Object.keys(groups).map(letter => `<a href="#${slugify(letter)}">${letter}</a>`).join(' · ')
+          }
+        </p>
         <table>
           <thead>
             <tr><th>Term</th><th>Definition</th></tr>
           </thead>
-          <tbody>
-            ${
-              entries.map(({ name, definition }) => `
-                <tr id="${slugify(name)}">
-                  <td><strong>${name}</strong></td>
-                  <td>${definition}</td>
-                </tr>
-              `).join('')
-            }
-          </tbody>
+          ${
+            // One tbody per letter, so that row shading restarts with each letter
+            Object.entries(groups).map(([letter, group]) => `
+              <tbody>
+                <tr><th colspan="2" id="${slugify(letter)}">${letter}</th></tr>
+                ${
+                  group.map(({ name, definition }) => `
+                    <tr id="${slugify(name)}">
+                      <td><strong>${name}</strong></td>
+                      <td>${definition}</td>
+                    </tr>
+                  `).join('')
+                }
+              </tbody>
+            `).join('')
+          }
         </table>
       `;
 
