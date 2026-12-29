@@ -4,7 +4,7 @@
 The _circle of fifths_ is a visual representation of the relationships between the 12 notes of the chromatic scale. It relates intervals, chords, and key signatures and is the foundation for understanding harmony. Practically, it can provide explanations as to why some intervals may sound dissonant, why some set of notes may sound "good" together, or how "bright" or "dark" a scale may feel.
 
 ## Structure
-The circle of fifths places the 12 chromatic notes in a circle, starting on $\text{C}$, to the fifth above, which is $\text{G}$, to the fifth of $\text{G}$ which is $\text{D}$ and repeats this until it reaches back to $\text{C}$. This results in the following notes: $\text{C}$ → $\text{G}$ → $\text{D}$ → $\text{A}$ → $\text{E}$ → $\text{B}$ → $\text{F}\sharp$ → $\text{C}\sharp$ → $\text{G}\sharp$ → $\text{D}\sharp$ → $\text{A}\sharp$ → $\text{F}$ → $\text{C}$. Going up a fifth means going up 7 semitones, and since 7 and 12 are coprime, repeatedly adding 7 modulo 12 will cycle through all 12 notes before returning to the starting note. Notice also that going counter-clockwise moves by fourths, as a fourth is the inverse interval of a fifth.
+The circle of fifths places the 12 chromatic notes in a circle, starting on $\text{C}$, to the fifth above, which is $\text{G}$, to the fifth of $\text{G}$ which is $\text{D}$ and repeats this until it reaches back to $\text{C}$. This results in the following notes: $\text{C}$ → $\text{G}$ → $\text{D}$ → $\text{A}$ → $\text{E}$ → $\text{B}$ → $\text{G}\flat$ → $\text{D}\flat$ → $\text{A}\flat$ → $\text{E}\flat$ → $\text{B}\flat$ → $\text{F}$ → $\text{C}$. Going up a fifth means going up 7 semitones, and since 7 and 12 are coprime, repeatedly adding 7 modulo 12 will cycle through all 12 notes before returning to the starting note. Notice also that going counter-clockwise moves by fourths, as a fourth is the inverse interval of a fifth.
 
 When the 12 notes are placed on a circle, it looks like this:
 
@@ -19,9 +19,6 @@ For the moment, the above arrangement doesn't look like much, but observe what h
 
 The highlighted notes form a contiguous section of the circle. This is true for any diatonic scale: all notes of a diatonic scale will always form a contiguous section of 7 notes on the circle of fifths. If we consider the qualities of the chords formed on each scale degree, we get the following pattern, going clockwise: major → major → major → minor → minor → minor → diminished.
 
-> [!NOTE]
-> Remember how notes of a scale were called scale [_degrees_](../where-the-theory-starts#scale-degrees) ? That terminology makes total sense when viewing a scale from the perspective of the circle of fifths.
-
 Now let's add to the circle the relative minor tonics of each major tonic. As seen previously, the tonic of minor scale is always located 3 semitones below the tonic of its relative major scale. Thus, adding them results in this:
 
 > [!COF]
@@ -29,7 +26,7 @@ Now let's add to the circle the relative minor tonics of each major tonic. As se
 
 The highlighted notes in blue form the $\text{A}$ minor scale, which is the relative minor of $\text{C}$ major, highlighted in green. Notice how the minor scale is offset by three degrees.
 
-Conceptually, the circle of fifths can be used to determine which notes sound consonant together. Notes that are close to each other on the circle will tend to sound good together, while notes that are far apart will tend to sound dissonant. The pentatonic scale makes use of this and removes from the major scale the two notes that are the furthest apart: $\text{F}$ and $\text{B}$ in the case of $\text{C}$ major as shown below. Note that these are on opposite sides of the circle, and form a tritone which is considered the most dissonant interval. This enables the pentatonic scale to sound "smoother" and without tension. Below is shown the $\text{C}$ major pentatonic scale. Notice how $\text{F}$ and $\text{B}$ are the extremities of the $\text{C}$ major scale, and form a tritone because they are on opposite sides of the circle.
+Conceptually, the circle of fifths can be used to determine which notes sound consonant together. Notes that are close to each other on the circle will tend to sound good together, while notes that are far apart will tend to sound dissonant. The pentatonic scale makes use of this and removes from the major scale the two notes that are the furthest apart: $\text{F}$ and $\text{B}$ in the case of $\text{C}$ major as shown below. Note that these are on opposite sides of the circle, and form a tritone which is considered the most dissonant interval. This enables the pentatonic scale to sound "smoother" and without tension. Below is shown the $\text{C}$ major pentatonic scale.
 
 > [!COF]
 > { "highlightedNotes": [0, 1, 2, 3, 4], "connectingLines": [[5, 11]] }
@@ -38,7 +35,7 @@ Consider each scale degree of a major scale and the quality of the chord formed 
 
 
 > [!TIP]
-> This is often used in melodies, where for each underlying chord, the melody uses notes from the corresponding pentatonic scale, ensuring the melody always sounds "good" by effectively removing the largest intervals and thus the most dissonant ones. This provides a solid starting point to impovisation or melody writing, but can sound "boring" if overused, as it removes much of the tension and release that comes from dissonance and resolution.
+> This is often used in melodies, where for each underlying chord, the melody uses notes from the corresponding pentatonic scale, ensuring the melody always sounds "good" by effectively removing the largest intervals and thus the most dissonant ones. This provides a solid starting point to improvisation or melody writing, but can sound "boring" if overused, as it removes much of the tension and release that comes from dissonance and resolution.
 > 
 > Jazz pianists also often play what's referred to as _outside_ lines. Outside in this context simply means using the non-highlighted notes as basis for melody, chords or scales.
 
@@ -56,7 +53,7 @@ Observe how the key signatures change as you move around the circle. Starting on
 
   <blockquote>
     [!CENTER]
-    Both these key signatures are enharmonically equivalent, e.g. they represent the same diatonic scale. We call the one on the left $\text{F}\sharp$ major and the one on the right $\text{G}\flat$ major.
+    Both these key signatures are enharmonically equivalent, i.e. they represent the same diatonic scale. We call the one on the left $\text{F}\sharp$ major and the one on the right $\text{G}\flat$ major.
   </blockquote>
 </div>
 

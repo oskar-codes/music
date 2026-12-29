@@ -20,16 +20,16 @@ _Intervals_ are differences in pitch between two notes. For example as seen befo
 | No. semitones | Note               | Interval name (Major, Minor or Perfect) | Interval name (Augmented or Diminished) |
 |:-------------:| -------------------| ----------------------------------------| --------------------------------------- |
 | 0             | $\text{C}$         | Perfect unison                          | Diminished second                       |
-| 1             | $\text{C}\sharp$   | Minor second                            | Augmented unison                        |
+| 1             | $\text{D}\flat$    | Minor second                            | Augmented unison                        |
 | 2             | $\text{D}$         | Major second                            | Diminished third                        |
-| 3             | $\text{D}\sharp$   | Minor third                             | Augmented second                        |
+| 3             | $\text{E}\flat$    | Minor third                             | Augmented second                        |
 | 4             | $\text{E}$         | Major third                             | Diminished fourth                       |
 | 5             | $\text{F}$         | Perfect fourth                          | Augmented third                         |
 | 6             | $\text{F}\sharp$   | Tritone                                 | Diminished fifth / Augmented fourth     |
 | 7             | $\text{G}$         | Perfect fifth                           | Diminished sixth                        |
-| 8             | $\text{G}\sharp$   | Minor sixth                             | Augmented fifth                         |
+| 8             | $\text{A}\flat$    | Minor sixth                             | Augmented fifth                         |
 | 9             | $\text{A}$         | Major sixth                             | Diminished seventh                      |
-| 10            | $\text{A}\sharp$   | Minor seventh                           | Augmented sixth                         |
+| 10            | $\text{B}\flat$    | Minor seventh                           | Augmented sixth                         |
 | 11            | $\text{B}$         | Major seventh                           | Diminished octave                       |
 | 12            | $\text{C}$ (oct.)  | Perfect octave                          | Augmented seventh                       |
 
@@ -47,18 +47,20 @@ An interval with a major quality refers to an interval where the second note is 
 An interval with a minor quality refers to an interval where the second note is one semitone lower than a major interval. For example, $\text{C}$ to $\text{E}\flat$ is a minor third because $\text{E}\flat$ is one semitone lower than $\text{E}$, which is the third note in the major scale starting from $\text{C}$.
 
 ### Using augmented and diminished
-These qualities also relate to the major scale, but act more directly on the associated scale degree.
-- Augmented intervals add a semitone to the scale degree. For example, $\text{C}$ to $\text{G}\sharp$ is an augmented fifth because $\text{G}$ is the fifth note of the major scale, and the augmented modifier adds a semitone, thus resulting in $\text{G}\sharp$.
-- Diminished intervals move the scale degree 1 step down in the major scale. For example, $\text{C}$ to $\text{E}$ is a diminished fourth, because $\text{F}$ is the fourth note of the major scale, and the diminished modifier moves it 1 step down in the major scale, thus resulting in $\text{D}$. That is with the exception of the tritone, which is also called a diminished fifth even though $\text{F}\sharp$ is not in the major scale.
+These qualities describe intervals that are one semitone larger or smaller than the ones above.
+- An augmented interval is one semitone larger than a perfect or major interval. For example, $\text{C}$ to $\text{G}$ is a perfect fifth, so $\text{C}$ to $\text{G}\sharp$ is an augmented fifth.
+- A diminished interval is one semitone smaller than a perfect or minor interval. For example, $\text{C}$ to $\text{F}$ is a perfect fourth, so $\text{C}$ to $\text{F}\flat$ is a diminished fourth. Similarly, $\text{C}$ to $\text{B}\flat$ is a minor seventh, so $\text{C}$ to $\text{B}\flat\flat$ ($\text{B}$ flattened twice) is a diminished seventh. Note that a major interval made one semitone smaller is a minor interval, not a diminished one.
+
+These intervals always sound the same as another one. For example, $\text{F}\flat$ is enharmonically equivalent to $\text{E}$, so a diminished fourth sounds the same as a major third. Only the name changes: $\text{C}$ to $\text{F}\flat$ is still called a fourth, because it is written with an $\text{F}$, the fourth note of the major scale. In the same way, the tritone can be called an augmented fourth ($\text{C}$ to $\text{F}\sharp$) or a diminished fifth ($\text{C}$ to $\text{G}\flat$).
 
 > [!NOTE]
 > Both these systems may seem arbitrary, but they are based on the _circle of fifths_, which is a fundamental concept in music theory. It is explained in [the section about the circle of fifths](../the-circle-of-fifths/index.md).
 
 ### Above the octave
-Intervals can also extend to above an octave, where the scale degree continues above 8 (the perfect octave). For example, a ninth from $\text{C}$ is $\text{D}$, but an octave further. Even though the second and ninth notes are enharmonically equivalent, they are useful for denoting chords. Notes in chords also often use a slightly different interval naming system, especially in Jazz. See [the section about advanced chords](../deeper-into-chords/index.md#advanced-chords).
+Intervals can also extend to above an octave, where the scale degree continues above 8 (the perfect octave). For example, a ninth from $\text{C}$ is $\text{D}$, but an octave further. Even though the second and ninth notes have the same name, distinguishing them is useful for denoting chords. Notes in chords also often use a slightly different interval naming system, especially in Jazz. See [the section about advanced chords](../deeper-into-chords/index.md).
 
 ### Inversions
-_Inverting_ an interval means taking the lower note of the interval and moving it up by an octave. This produces another interval. For example let's consider the interval between $\text{C}$ and $\text{E}$. It forms a major third, because they are 4 semitones apart. Now inverting this interval would mean taking the lower note, e.g. $\text{C}$, and putting it one octave above. This leads to a minor sixth, because there are 8 semitones between $\text{E}$ and the $\text{C}$ an octave above.
+_Inverting_ an interval means taking the lower note of the interval and moving it up by an octave. This produces another interval. For example let's consider the interval between $\text{C}$ and $\text{E}$. It forms a major third, because they are 4 semitones apart. Now inverting this interval would mean taking the lower note, i.e. $\text{C}$, and putting it one octave above. This leads to a minor sixth, because there are 8 semitones between $\text{E}$ and the $\text{C}$ an octave above.
 
 Below are all the intervals within an octave, and their corresponding inversions.
 
