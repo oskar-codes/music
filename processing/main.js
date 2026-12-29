@@ -388,14 +388,6 @@
         await MathJax.startup.promise;
         await MathJax.typesetPromise([...glossaries]);
       }
-    },
-
-    
-    setHeaderIds() {
-      const headers = document.querySelectorAll('h1,h2,h3,h4,h5,h6');
-      for (const header of headers) {
-        header.id = slugify(header.textContent);
-      }
     }
   }
 })();
