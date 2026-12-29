@@ -1419,6 +1419,20 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   position: relative;
 }
 
+.notes-container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.notes-container .note-name {
+  position: absolute;
+  margin-top: 3px;
+  text-align: center;
+  color: white;
+}
+
 .circle-of-fifths .highlighted-note {
   color: var(--piano-highlight-color) !important;
 }
