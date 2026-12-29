@@ -3,6 +3,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     // Run all processes
     Object.values(processes).forEach(p => p());
+    window.addEventListener('resize', processes.fitFigures);
   });
   
   // Turn a title into an id usable in links
@@ -45,6 +46,7 @@
 
         const container = document.createElement('div');
         container.classList.add('piano');
+        container.dataset.width = octaves * 300;
 
         const div = document.createElement('div');
         div.id = `piano-${index}`;
@@ -138,7 +140,7 @@
         ]
 
         blockquote.outerHTML = `
-          <div class="circle-of-fifths">
+          <div class="circle-of-fifths" data-width="${width}">
             <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
               <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="#555264" stroke-width="2"/>
               <g fill="white" font-size="24" text-anchor="middle" dominant-baseline="middle">
@@ -275,6 +277,15 @@
       }
 
 
+    },
+
+    // Shrink the pianos and circles that are wider than the page
+    fitFigures() {
+      for (const figure of document.querySelectorAll('.piano, .circle-of-fifths')) {
+        const { paddingLeft, paddingRight } = getComputedStyle(figure.parentElement);
+        const available = figure.parentElement.clientWidth - parseFloat(paddingLeft) - parseFloat(paddingRight);
+        figure.style.zoom = Math.min(1, available / figure.dataset.width);
+      }
     },
 
     setSVGEmbeds() {

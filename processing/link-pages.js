@@ -2,6 +2,7 @@
  * Ties the built pages together. Runs once on all of out/music, after cmark-gfm:
  *
  * - gives every heading an id
+ * - sets the title of every page
  * - numbers the chapters, following the order of src/chapters.json
  * - adds the previous/next navigation at the bottom of each chapter
  * - fills <div class="toc"></div> with the table of contents
@@ -14,6 +15,9 @@ import { fileURLToPath } from 'url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = join(root, 'out/music');
+
+// Title of the front page, also shown after the title of all other pages
+const siteName = 'Music theory';
 
 const fail = message => {
   console.error(`Error: ${message}`);
@@ -81,6 +85,13 @@ const pages = new Map(
     .sort()
     .map(path => [path, readPage(path)])
 );
+
+// Page titles, shown in browser tabs and search results
+for (const page of pages.values()) {
+  const heading = page.headings.find(({ level }) => level === 1);
+  const title = heading && page.path !== 'index.html' ? `${heading.title.replace(/<[^>]+>/g, '')} - ${siteName}` : siteName;
+  page.html = page.html.replace('<title></title>', () => `<title>${title}</title>`);
+}
 
 // Number the chapters
 const chapters = JSON.parse(readFileSync(join(root, 'src/chapters.json'), 'utf8')).map((name, i) => {
