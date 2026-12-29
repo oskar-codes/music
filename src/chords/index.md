@@ -41,7 +41,7 @@ Major, Minor, Augmented and Diminished are called chord _qualities_. Along with 
 </div>
 
 ## Triads in scales
-Many scales contain triads, constructed with a scale degree as the root of the triad, and then skipping each other note to form the triad. In the four scales of the [previous chapter](../where-the-theory-starts/index.md), each scale degree has an associated triad.
+Many scales contain triads, constructed with a scale degree as the root of the triad, and then skipping each other note to form the triad. In the four scales of the [previous chapter](../scales-and-keys/index.md), each scale degree has an associated triad.
 
 For example, here is how to construct a triad on the $\text{III}$ of ${\text{C}}$ major:
 - The $\text{III}$ of $\text{C}$ major is $\text{E}$.

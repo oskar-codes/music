@@ -29,7 +29,7 @@ Written on 2026-12-29, and updated as things get fixed.
 - **Language:** the typos, the "e.g." used for "i.e.", and the repeated explanation of F and B in chapter IV.
 - **Circle spelling:** the text and the figure in chapter IV now both use flats.
 - **Website:** pages have a title, and adapt to phones. Keyboards and circles shrink when they are wider than the page.
-- **Structure:** scales and chords are now separate chapters, and chapter I is now called Notes and intervals, folder included.
+- **Structure:** scales and chords are now separate chapters, and chapter I is now called Notes and intervals. Their folders have the same names.
 
 ## 2. Explanations to strengthen
 
@@ -55,8 +55,8 @@ Written on 2026-12-29, and updated as things get fixed.
 |---|---|---|
 | [I, line 57](src/notes-and-intervals/index.md#L57) | Interval qualities are explained by the circle of fifths | Chapter IV never does it |
 | [I, line 60](src/notes-and-intervals/index.md#L60) | See "the section about advanced chords" | The link goes to an empty chapter |
-| [II, line 8](src/where-the-theory-starts/index.md#L8) | The circle explains why the major scale sounds good | Only partly covered |
-| [II, line 57](src/where-the-theory-starts/index.md#L57) | Modes are explained "in detail later" | Empty heading |
+| [II, line 8](src/scales-and-keys/index.md#L8) | The circle explains why the major scale sounds good | Only partly covered |
+| [II, line 57](src/scales-and-keys/index.md#L57) | Modes are explained "in detail later" | Empty heading |
 | [III, line 190](src/chords/index.md#L190) | Rootless voicings "will be explored later" | Nowhere yet |
 | [IV, line 4](src/the-circle-of-fifths/index.md#L4) | The circle explains how bright or dark a scale feels | Never mentioned again |
 
@@ -237,7 +237,6 @@ These are from memory, so check them against a lead sheet first.
 
 1. ~~Add the viewport and the page titles.~~ Done.
 2. ~~Split chapter II.~~ Done. Still to do in the new chapters:
-   - Scales and keys: rename its folder, which is still `where-the-theory-starts`.
    - Scales and keys: the pentatonics.
    - Chords: chord notation, sixth chords, suspended chords, the seventh chord table, and the inversion figures (see [section 2](#2-explanations-to-strengthen)).
 3. Finish the circle of fifths: interval qualities, and chords. For chords, show that I, IV and V are neighbours, and that II-V-I moves counter-clockwise (D, G, C). This leads directly to chapter VI.
