@@ -57,7 +57,7 @@ These intervals always sound the same as another one. For example, $\text{F}\fla
 > Both these systems may seem arbitrary, but they are based on the _circle of fifths_, which is a fundamental concept in music theory. It is explained in [the section about the circle of fifths](../the-circle-of-fifths/index.md).
 
 ### Above the octave
-Intervals can also extend to above an octave, where the scale degree continues above 8 (the perfect octave). For example, a ninth from $\text{C}$ is $\text{D}$, but an octave further. Even though the second and ninth notes have the same name, distinguishing them is useful for denoting chords. Notes in chords also often use a slightly different interval naming system, especially in Jazz. See [the section about advanced chords](../deeper-into-chords/index.md).
+Intervals can also extend to above an octave, where the scale degree continues above 8 (the perfect octave). For example, a ninth from $\text{C}$ is $\text{D}$, but an octave further. Even though the second and ninth notes have the same name, distinguishing them is useful for denoting chords. Notes in chords also often use a slightly different interval naming system, especially in Jazz. See [the chapter about extended chords](../extended-chords/index.md).
 
 ### Inversions
 _Inverting_ an interval means taking the lower note of the interval and moving it up by an octave. This produces another interval. For example let's consider the interval between $\text{C}$ and $\text{E}$. It forms a major third, because they are 4 semitones apart. Now inverting this interval would mean taking the lower note, i.e. $\text{C}$, and putting it one octave above. This leads to a minor sixth, because there are 8 semitones between $\text{E}$ and the $\text{C}$ an octave above.

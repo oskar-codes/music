@@ -1,9 +1,35 @@
 [
-  "notes-and-intervals",
-  "scales-and-keys",
-  "chords",
-  "the-circle-of-fifths",
-  "deeper-into-scales",
-  "deeper-into-chords",
-  "putting-it-together"
+  {
+    "part": "Foundations",
+    "chapters": [
+      "notes-and-intervals",
+      "scales-and-keys",
+      "chords",
+      "the-circle-of-fifths",
+      "modes"
+    ]
+  },
+  {
+    "part": "Harmony in motion",
+    "chapters": [
+      "chord-progressions",
+      "extended-chords",
+      "voicings"
+    ]
+  },
+  {
+    "part": "Chromatic harmony",
+    "chapters": [
+      "dominant-chords",
+      "diminished-chords-and-symmetry",
+      "leaving-the-key"
+    ]
+  },
+  {
+    "part": "Real music",
+    "chapters": [
+      "the-blues",
+      "analyzing-standards"
+    ]
+  }
 ]

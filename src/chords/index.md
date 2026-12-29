@@ -160,6 +160,12 @@ For visualizations of these chords, see the following pages:
 - [Seventh chords of the harmonic minor scale](../resources/seventh-chords/harmonic-minor.md)
 - [Seventh chords of the melodic minor scale](../resources/seventh-chords/melodic-minor.md)
 
+## Sixth chords
+
+## Suspended chords
+
+## Chord notation
+
 ## Inversions
 The chords shown above were all in _root position_. That is, the lowest note of the chord was always the root. _Inversions_ on the other hand are chord voicings where the lowest note (the bass note) is not the root, but any other note of the chord. Inversions are numbered by the chord tone they have as bass, e.g. if the bass is the second note of the chord, the voicing is called a _first_ inversion. For example, $\text{C}$ major with $\text{E}$ as bass note is $\text{C}$ major 1st inversion, while with $\text{G}$ as bass note it is $\text{C}$ major 2nd inversion. See the below examples.
 

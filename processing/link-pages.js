@@ -3,7 +3,7 @@
  *
  * - gives every heading an id
  * - sets the title of every page
- * - numbers the chapters, following the order of src/chapters.json
+ * - numbers the chapters, following the parts and the order of src/chapters.json
  * - adds the previous/next navigation at the bottom of each chapter
  * - fills <div class="toc"></div> with the table of contents
  * - warns about broken internal links
@@ -93,8 +93,10 @@ for (const page of pages.values()) {
   page.html = page.html.replace('<title></title>', () => `<title>${title}</title>`);
 }
 
-// Number the chapters
-const chapters = JSON.parse(readFileSync(join(root, 'src/chapters.json'), 'utf8')).map((name, i) => {
+// Number the chapters. The numbering continues from one part to the next.
+const parts = JSON.parse(readFileSync(join(root, 'src/chapters.json'), 'utf8'));
+
+const chapters = parts.flatMap(part => part.chapters).map((name, i) => {
   const page = pages.get(`${name}/index.html`);
   if (!page) fail(`src/chapters.json lists "${name}", but src/${name}/index.md doesn't exist.`);
 
@@ -123,9 +125,13 @@ chapters.forEach(({ page }, i) => {
 });
 
 // Table of contents
-const toc = chapters.map(({ name, title, headings }) =>
-  `<h3><a href="${name}/">${title}</a></h3>${renderHeadings(headings, `${name}/`)}`
-).join('\n');
+const renderChapter = ({ name, title, headings }) =>
+  `<h3><a href="${name}/">${title}</a></h3>${renderHeadings(headings, `${name}/`)}`;
+
+const toc = parts.map((part, i) => {
+  const partChapters = chapters.filter(({ name }) => part.chapters.includes(name));
+  return `<h2>Part ${i + 1}: ${part.part}</h2>\n${partChapters.map(renderChapter).join('\n')}`;
+}).join('\n');
 
 const index = pages.get('index.html');
 index.html = index.html.replace('<div class="toc"></div>', () => toc);

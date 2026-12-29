@@ -70,7 +70,7 @@ You'll notice that the $\text{A}$ minor pentatonic scale contains the same notes
 
 ## Important terminology
 ### Diatonic scales
-A _diatonic scale_ is a seven-note scale that contains five whole steps and two half steps, in which the two half steps are separated from each other by either two or three whole steps (i.e. they are maximally separated). The major scale and natural minor scale are diatonic scales. This is explained in detail [later](../deeper-into-scales/index.md#modes), but all modes of the major scale are also diatonic.
+A _diatonic scale_ is a seven-note scale that contains five whole steps and two half steps, in which the two half steps are separated from each other by either two or three whole steps (i.e. they are maximally separated). The major scale and natural minor scale are diatonic scales. This is explained in detail [later](../modes/index.md), but all modes of the major scale are also diatonic.
 
 ### Scale degrees
 A scale _degree_ is the position of a note on the scale relative to the tonic, i.e. it is the number given to a step of the scale. It can be written using Arabic numerals or Roman numerals. For example we may say that in the $\text{E}\flat$ major scale, $\text{E}\flat$ is the $\text{I}$, or $\text{A}\flat$ is the $\text{IV}$. Notes outside the scale can also be denoted this way using flats or sharps: $\text{A}$ is the $\flat\text{V}$ ("flat five") or the $\sharp\text{IV}$ ("sharp four").
