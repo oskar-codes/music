@@ -10,7 +10,7 @@ The 7 white notes ($\text{C}$, $\text{D}$, $\text{E}$, $\text{F}$, $\text{G}$, $
 ## Scales as interval sets
 A scale can be defined as a set of notes, but it is generally more useful to see it as a set of intervals. That way, one can [transpose](../notes-and-intervals/index.md#transposition) the intervals to any tonic, and obtain the corresponding scale.
 
-Let's see an example. We denote a semitone (half-step) as $\text{H}$ and a whole step as $\text{W}$. Then, taking the notes of the $\text{C}$ major scale and starting from $\text{C}$, we have the following intervals: $\text{W}$ - $\text{W}$ - $\text{H}$ - $\text{W}$ - $\text{W}$ - $\text{W}$ - $\text{H}$. This is the definition of the major scale.
+Let's see an example. We denote a semitone (half-step) as $\text{H}$ and a whole step as $\text{W}$. Then, taking the notes of the $\text{C}$ major scale and starting from $\text{C}$, we have the following intervals: $\text{W}-\text{W}-\text{H}-\text{W}-\text{W}-\text{W}-\text{H}$. This is the definition of the major scale.
 
 We can apply the same set of intervals to another tonic, using transposition. Starting for example from $\text{E}\flat$, we get the $\text{E}\flat$ major scale:
 
@@ -23,7 +23,7 @@ We can apply the same set of intervals to another tonic, using transposition. St
 In addition to the major scale, the following are common scales found in several genres of music.
 
 ## The minor scale
-The minor scale is defined with intervals as: $\text{W}$ - $\text{H}$ - $\text{W}$ - $\text{W}$ - $\text{H}$ - $\text{W}$ - $\text{W}$. It is sometimes called the natural minor scale to distinguish it from other minor scales.
+The minor scale is defined with intervals as: $\text{W}-\text{H}-\text{W}-\text{W}-\text{H}-\text{W}-\text{W}$. It is sometimes called the natural minor scale to distinguish it from other minor scales.
 
 For example, here is the $\text{C}$ minor scale:
 
@@ -37,7 +37,7 @@ We also say that $\text{C}$ minor is the _parallel_ minor of the $\text{C}$ majo
 ## The harmonic minor scale
 The harmonic minor scale is the same as the minor scale, but with a _raised_ seventh scale degree. In $\text{C}$ minor, the seventh is $\text{B}\flat$, whereas in $\text{C}$ harmonic minor, the seventh is $\text{B}$.
 
-This results in the intervals: $\text{W}$ - $\text{H}$ - $\text{W}$ - $\text{W}$ - $\text{H}$ - $\text{WH}$ - $\text{H}$. Where $\text{WH}$ denotes a whole step plus a half step, i.e. 3 semitones.
+This results in the intervals: $\text{W}-\text{H}-\text{W}-\text{W}-\text{H}-\text{WH}-\text{H}$. Where $\text{WH}$ denotes a whole step plus a half step, i.e. 3 semitones.
 
 > [!PIANO]
 > {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ harmonic minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "G#4", "B4", "C5"]}
@@ -45,7 +45,7 @@ This results in the intervals: $\text{W}$ - $\text{H}$ - $\text{W}$ - $\text{W}$
 ## The melodic minor scale
 The melodic minor scale is the same as the harmonic minor scale, but with an additional raised sixth scale degree. In $\text{C}$ harmonic minor, the sixth is $\text{A}\flat$, whereas in $\text{C}$ melodic minor, the sixth is $\text{A}$.
 
-This results in the intervals: $\text{W}$ - $\text{H}$ - $\text{W}$ - $\text{W}$ - $\text{W}$ - $\text{W}$ - $\text{H}$.
+This results in the intervals: $\text{W}-\text{H}-\text{W}-\text{W}-\text{W}-\text{W}-\text{H}$.
 
 > [!PIANO]
 > {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ melodic minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "A4", "B4", "C5"]}
