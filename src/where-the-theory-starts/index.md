@@ -8,7 +8,7 @@ A _Scale_ is a set of notes between one note and its octave. A scale can contain
 The 7 white notes ($\text{C}$, $\text{D}$, $\text{E}$, $\text{F}$, $\text{G}$, $\text{A}$ and $\text{B}$) form what is known as a major scale. More specifically, this set of notes is the $\textbf{C}$ major scale. Note that this specific set of notes originally exists because "they sound good together", but the reason for this can also be explained using the [circle of fifths](../the-circle-of-fifths/index.md).
 
 ## Scales as interval sets
-A scale can be defined as a set of notes, but it is generally more useful to see it as a set of intervals. That way, one can [transpose](../the-building-blocks/index.md#transposition) the intervals to any tonic, and obtain the corresponding scale.
+A scale can be defined as a set of notes, but it is generally more useful to see it as a set of intervals. That way, one can [transpose](../notes-and-intervals/index.md#transposition) the intervals to any tonic, and obtain the corresponding scale.
 
 Let's see an example. We denote a semitone (half-step) as $\text{H}$ and a whole step as $\text{W}$. Then, taking the notes of the $\text{C}$ major scale and starting from $\text{C}$, we have the following intervals: $\text{W}$ - $\text{W}$ - $\text{H}$ - $\text{W}$ - $\text{W}$ - $\text{W}$ - $\text{H}$. This is the definition of the major scale.
 
