@@ -1,27 +1,35 @@
 [
   {
-    "name": "Accidentals",
-    "definition": "An alteration of a given pitch. The most common accidentals are sharpened ($\\sharp$) or flattened ($\\flat$) notes, but there are also double sharps (𝄪) and double flats (𝄫), or even semisharps and semiflats."
+    "name": "Accidental",
+    "definition": "An alteration of a given pitch. The most common accidentals are the sharp ($\\sharp$), the flat ($\\flat$) and the natural ($\\natural$), but there are also double sharps (𝄪) and double flats (𝄫), or even semisharps and semiflats."
   },
   {
     "name": "Augmented",
-    "definition": "When referring to a tone or note, an augmented tone is a sharpened tone, usually used when talking about scale degrees. For example in $\\text{C}$ major, the augmented fourth is $\\text{F}\\sharp$. When referring to a chord, an augmented chord is a triad with a major third and an augmented fifth."
+    "definition": "An augmented interval is one semitone larger than a perfect or major interval. For example in $\\text{C}$ major, the augmented fourth is $\\text{F}\\sharp$. When referring to a chord, an augmented chord is a triad with a major third and an augmented fifth."
   },
   {
     "name": "Bass note",
-    "definition": "Another term for the root note of a chord, usually the lowest note."
+    "definition": "The lowest sounding note of a chord, which may or may not be the root."
+  },
+  {
+    "name": "Cadence",
+    "definition": "A chord progression that ends a musical phrase, giving a sense of resolution or pause. The most common ones are the perfect cadence ($\\text{V}-\\text{I}$), which sounds conclusive, the plagal cadence ($\\text{IV}-\\text{I}$), which is softer, the half cadence, which ends on $\\text{V}$ and sounds unfinished, and the deceptive cadence, where $\\text{V}$ resolves to a chord other than the expected $\\text{I}$, most often $\\text{VI}$, but also $\\text{III}$."
   },
   {
     "name": "Chord",
     "definition": "A set of notes usually played together, forming a harmonic context."
   },
   {
+    "name": "Chord extension",
+    "definition": "A chord tone added beyond the seventh by continuing to stack thirds, namely the 9th, 11th and 13th. These are the 2nd, 4th and 6th degrees raised by an octave. For example, adding a 9th to $\\text{C}$ dominant 7th gives $\\text{C}9$: $\\text{C}-\\text{E}-\\text{G}-\\text{B}\\flat-\\text{D}$. Extensions add color to a chord, and can be altered with accidentals, such as $\\flat9$ or $\\sharp11$."
+  },
+  {
     "name": "Chord tones",
-    "definition": "The individual notes of a chord. For example, the chord tones of $\\text{C}$ dominant 7th are $\\text{C}$, $\\text{E}$, $\\text{G}$ and $\\text{B}\\flat$"
+    "definition": "The individual notes of a chord. For example, the chord tones of $\\text{C}$ dominant 7th are $\\text{C}$, $\\text{E}$, $\\text{G}$ and $\\text{B}\\flat$."
   },
   {
     "name": "Chord voicing",
-    "definition": "The set of pitches one chooses to play a chord. For example, the Kenny Barron voicing of $\\text{C}$ minor is, in increasing order, $\\text{C}-\\text{G}-\\text{D}-\\text{E}\\flat-\\text{B}\\flat-F$. Countless voicings exist, and serve both the sound one wants to express, and the ease of playing of the chord."
+    "definition": "The set of pitches one chooses to play a chord. For example, the Kenny Barron voicing of $\\text{C}$ minor is, in increasing order, $\\text{C}-\\text{G}-\\text{D}-\\text{E}\\flat-\\text{B}\\flat-\\text{F}$. Countless voicings exist, and serve both the sound one wants to express, and the ease of playing of the chord."
   },
   {
     "name": "Chromatic",
@@ -33,7 +41,7 @@
   },
   {
     "name": "Consonance",
-    "definition": "The quality of a sound that is considered stable and pleasing to the ear, typically associated with intervals close to each other on the circle of fifths. For example, a perfect fifth is considered consonant."
+    "definition": "The quality of a sound that is considered stable and pleasing to the ear, roughly associated with intervals close to each other on the circle of fifths. For example, a perfect fifth is considered consonant."
   },
   {
     "name": "Context",
@@ -45,19 +53,23 @@
   },
   {
     "name": "Diminished",
-    "definition": "For a note, it refers to the flattening of that note, i.e. moving it one semitone below. Diminishing a tone also implies that the original tone is not played together with the diminished one, e.g. the tone has \"moved\". When referring to a chord, a diminished chord is a chord with a diminished third and a diminished fifth."
+    "definition": "A diminished interval is one semitone smaller than a perfect or minor interval. Diminishing a tone also implies that the original tone is not played together with the diminished one, i.e. the tone has \"moved\". When referring to a chord, a diminished chord is a chord with a minor third and a diminished fifth."
   },
   {
     "name": "Dissonance",
-    "definition": "The quality of a sound that is considered unstable and harsh to the ear, typically associated with intervals far apart on the circle of fifths. For example, a tritone is considered dissonant."
+    "definition": "The quality of a sound that is considered unstable and harsh to the ear, roughly associated with intervals far apart on the circle of fifths. For example, a tritone is considered dissonant."
+  },
+  {
+    "name": "Dominant",
+    "definition": "When referring to a scale degree, it is the 5th degree of a scale. The chord built on it creates tension that tends to resolve to the tonic. When referring to a chord, a dominant 7th chord is a major triad with a minor seventh, for example $\\text{G}-\\text{B}-\\text{D}-\\text{F}$. It contains a tritone between its third and its seventh, which gives it its tension. It naturally occurs on the 5th degree of the major scale."
   },
   {
     "name": "Enharmonic equivalence",
-    "definition": "Two musical expressions are called enharmonically equivalent if they refer to the same note, chord or scale. For example, $\\text{F}\\sharp$ and $\\text{G}\\flat$ are enharmonically equivalent, and $\\text{C}$ phrygian dominant and $\\text{F}$ minor harmonic are enharmonically equivalent."
+    "definition": "Two musical expressions are called enharmonically equivalent if they refer to the same note, chord or scale. For example, $\\text{F}\\sharp$ and $\\text{G}\\flat$ are enharmonically equivalent, and $\\text{G}\\sharp$ minor and $\\text{A}\\flat$ minor are enharmonically equivalent."
   },
   {
     "name": "Equal temperament",
-    "definition": "A musical temperament in which all intervals are equal, in order to generate an even division of the octave. In the chromatic scale, the ratio of semitones is thus $\\sqrt[12]{2}\\approx1.05946$ in equal temperament."
+    "definition": "A musical temperament in which all adjacent steps are equal, in order to generate an even division of the octave. In the chromatic scale, the ratio of semitones is thus $\\sqrt[12]{2}\\approx1.05946$ in equal temperament."
   },
   {
     "name": "Flat",
@@ -65,7 +77,7 @@
   },
   {
     "name": "Fully-diminished",
-    "definition": "A tetrad formed by 4 ascending thirds. An interesting property is that there only exists 3 fully diminished chords in the chromatic scale, each of them having 4 inversions, thus covering all 12 pitches."
+    "definition": "A chord formed by four notes separated by minor thirds. An interesting property is that there are only 3 fully-diminished chords in the chromatic scale, with no notes in common, thus covering all 12 pitches."
   },
   {
     "name": "Half step or Semitone",
@@ -73,7 +85,7 @@
   },
   {
     "name": "Half-diminished",
-    "definition": "A tetrad formed by a minor third, a diminished fifth and a minor seventh. It is also called a minor 7 flat 5 chord. It naturally occurs in diatonic scales, for instance as the seventh degree of the ionian mode."
+    "definition": "A tetrad formed by a minor third, a diminished fifth and a minor seventh. It is also called a minor 7 flat 5 chord. It naturally occurs in diatonic scales, for instance as the seventh degree of the Ionian mode."
   },
   {
     "name": "Harmonic minor scale",
@@ -97,39 +109,35 @@
   },
   {
     "name": "Key signature",
-    "definition": "The set of sharps or flats that define a specific key. For instance, $\\text{E}\\flat$ major has 3 flats, on $\\text{E}$, $\\text{A}$ and $\\text{B}$."
+    "definition": "The set of sharps or flats that define a specific key. For instance, $\\text{E}\\flat$ major has 3 flats, on $\\text{B}$, $\\text{E}$ and $\\text{A}$."
   },
   {
     "name": "Major",
-    "definition": "When referring to the interval, it is the interval formed with 4 semitones. When referring to the chord, it is the chord formed with a root, a major third, and a perfect fifth. When referring to a scale, it is the Ionian mode of the diatonic scale, formed by the ascending pattern of intervals: $\\text{W}$ - $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$ - $\\text{W}$ - $\\text{H}$."
+    "definition": "When referring to the interval, it is the interval formed with 4 semitones. When referring to the chord, it is the chord formed with a root, a major third, and a perfect fifth. When referring to a scale, it is the Ionian mode of the diatonic scale, formed by the ascending pattern of intervals: $\\text{W}-\\text{W}-\\text{H}-\\text{W}-\\text{W}-\\text{W}-\\text{H}$, where W is a whole step and H is a half step."
   },
   {
     "name": "Major scale",
-    "definition": "A diatonic scale formed by the ascending pattern of intervals: $\\text{W}$ - $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$ - $\\text{W}$ - $\\text{H}$. For example, the $\\text{C}$ major scale is made up of the notes: $\\text{C}$, $\\text{D}$, $\\text{E}$, $\\text{F}$, $\\text{G}$, $\\text{A}$ and $\\text{B}$. The major scale is also called the Ionian mode."
+    "definition": "A diatonic scale formed by the ascending pattern of intervals: $\\text{W}-\\text{W}-\\text{H}-\\text{W}-\\text{W}-\\text{W}-\\text{H}$, where W is a whole step and H is a half step. For example, the $\\text{C}$ major scale is made up of the notes: $\\text{C}$, $\\text{D}$, $\\text{E}$, $\\text{F}$, $\\text{G}$, $\\text{A}$ and $\\text{B}$. The major scale is also called the Ionian mode."
   },
   {
     "name": "Melodic minor scale",
-    "definition": "A minor scale with a raised sixth and seventh degree. Enharmonically equivalent to Major flat 3 or Dorian sharp seventh."
+    "definition": "A natural minor scale with a raised sixth and seventh degree. Also described as Major $\\flat3$ or Dorian $\\sharp7$."
   },
   {
     "name": "Minor",
-    "definition": "When referring to the interval, it is the interval formed with 3 semitones. When referring to the chord, it is the chord formed with a root, a minor third, and a perfect fifth. When referring to a scale, it is the Aeolian mode of the diatonic scale, formed by the ascending pattern of intervals: $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$."
+    "definition": "When referring to the interval, it is the interval formed with 3 semitones. When referring to the chord, it is the chord formed with a root, a minor third, and a perfect fifth. When referring to a scale, it is the Aeolian mode of the diatonic scale, formed by the ascending pattern of intervals: $\\text{W}-\\text{H}-\\text{W}-\\text{W}-\\text{H}-\\text{W}-\\text{W}$, where W is a whole step and H is a half step."
   },
   {
     "name": "Minor scale",
-    "definition": "A diatonic scale formed by the ascending pattern of intervals: $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$ - $\\text{H}$ - $\\text{W}$ - $\\text{W}$. For example, the $\\text{C}$ minor scale is made up of the notes: $\\text{C}$, $\\text{D}$, $\\text{E}\\flat$, $\\text{F}$, $\\text{G}$, $\\text{A}\\flat$ and $\\text{B}\\flat$. The minor scale is also called the Aeolian mode."
+    "definition": "A diatonic scale formed by the ascending pattern of intervals: $\\text{W}-\\text{H}-\\text{W}-\\text{W}-\\text{H}-\\text{W}-\\text{W}$, where W is a whole step and H is a half step. For example, the $\\text{C}$ minor scale is made up of the notes: $\\text{C}$, $\\text{D}$, $\\text{E}\\flat$, $\\text{F}$, $\\text{G}$, $\\text{A}\\flat$ and $\\text{B}\\flat$. The minor scale is also called the Aeolian mode."
   },
   {
     "name": "Mode",
-    "definition": "Modes use the same set of notes as the major scale, in the same order, but starting from one of its seven degrees which becomes its tonic. Thus, there are seven modes of the diatonic scale for each scale degree: $\\text{I}$: Ionian (major), $\\text{II}$: Dorian, $\\text{III}$: Phrygian, $\\text{IV}$: Lydian, $\\text{V}$: Mixolydian, $\\text{VI}$: Aeolian (minor), $\\text{VII}$: Locrian."
-  },
-  {
-    "name": "Modifier",
-    "definition": "Augmented and diminished are modifiers of a note. They respectively raise or lower the note by a semitone."
+    "definition": "Modes use the same set of notes as the major scale, in the same order, but starting from one of its seven degrees which becomes its tonic. Thus, there are seven modes of the diatonic scale, one for each scale degree: $\\text{I}$: Ionian (major), $\\text{II}$: Dorian, $\\text{III}$: Phrygian, $\\text{IV}$: Lydian, $\\text{V}$: Mixolydian, $\\text{VI}$: Aeolian (minor), $\\text{VII}$: Locrian."
   },
   {
     "name": "Musical temperament",
-    "definition": "A system of tuning in which the octave is divided into a specific number of equal parts. The most common temperament is the equal temperament, in which the octave is divided into 12 equal semitones."
+    "definition": "A tuning system that slightly alters pure intervals to make a fixed set of notes more usable. The most common temperament is the equal temperament, in which the octave is divided into 12 equal semitones."
   },
   {
     "name": "Octave",
@@ -141,7 +149,7 @@
   },
   {
     "name": "Pentatonic",
-    "definition": "A scale with 5 notes per octave. The most common ones, the major and minor pentatonic, can be obtained from the major and natural minor scales by ordering their notes by fifths (as in the circle of fifths) and removing the two at the ends. (e.g. $\\text{F}$ and $\\text{B}$ in $\\text{C}$ major: $\\cancel{\\mathrm{F}}-\\text{C}-\\text{G}-\\text{D}-\\text{A}-\\text{E}-\\cancel{\\mathrm{B}}$). This removes degrees 4 and 7 in major, and 2 and 6 in minor, leaving no semitones or tritones, thus removing dissonance."
+    "definition": "A scale with 5 notes per octave. The most common ones, the major and minor pentatonic, can be obtained from the major and natural minor scales by ordering their notes by fifths (as in the circle of fifths) and removing the two at the ends. In $\\text{C}$ major, $\\text{F}$ and $\\text{B}$ are removed to form $\\text{C}$ major pentatonic: $\\cancel{\\text{F}}-\\text{C}-\\text{G}-\\text{D}-\\text{A}-\\text{E}-\\cancel{\\text{B}}$. This removes degrees 4 and 7 in major, and 2 and 6 in minor, leaving no semitones or tritones, thus reducing dissonance."
   },
   {
     "name": "Perfect",
@@ -149,15 +157,15 @@
   },
   {
     "name": "Quality",
-    "definition": "Major, minor, augmented and diminished are qualities that alter an interval or a chord."
+    "definition": "Major, minor, augmented, diminished and perfect are qualities that describe intervals and chords."
   },
   {
     "name": "Raised degree",
-    "definition": "A scale degree that has been increased by one semitone. For example, if we raise the 4th degree of $\\text{C}$ major, we obtain a new scale with an $\\text{F}\\sharp$ instead of an $\\text{F}$ as the 4th degree, which produces in this case $\\text{C}$ lydian."
+    "definition": "A scale degree that has been increased by one semitone. For example, if we raise the 4th degree of $\\text{C}$ major, we obtain a new scale with an $\\text{F}\\sharp$ instead of an $\\text{F}$ as the 4th degree, which produces in this case $\\text{C}$ Lydian."
   },
   {
     "name": "Relative minor/major",
-    "definition": "The relative minor of a major scale is the natural minor scale formed on the 6th degree of the major scale. The aeolian mode (minor mode) is the 6th mode, and thus the relative minor of a major scale is enharmonically equivalent, i.e. it contains the same notes. Similarly, the relative major of a minor scale is the major scale formed on the 3rd degree of the minor scale."
+    "definition": "The relative minor of a major scale is the natural minor scale formed on the 6th degree of the major scale. The Aeolian mode (minor mode) is the 6th mode, and thus the relative minor of a major scale contains the same notes. Similarly, the relative major of a minor scale is the major scale formed on the 3rd degree of the minor scale."
   },
   {
     "name": "Root",
@@ -165,7 +173,7 @@
   },
   {
     "name": "Rootless voicing",
-    "definition": "A chord voicing where the root note is ommitted. This is often used in jazz, allowing the pianist to add more chord extensions and let the bass play the root note."
+    "definition": "A chord voicing where the root note is omitted. This is often used in jazz, allowing the pianist to add more chord extensions and let the bass play the root note."
   },
   {
     "name": "Scale",
@@ -173,7 +181,7 @@
   },
   {
     "name": "Scale degree",
-    "definition": "The index of a note in a scale. For example, the third scale degree of $\\text{E}\\flat$ major is $\\text{G}$, and the sixth scale degree of $\\text{B}$ melodic minor is $\\text{A}\\flat$."
+    "definition": "The index of a note in a scale. For example, the third scale degree of $\\text{E}\\flat$ major is $\\text{G}$, and the sixth scale degree of $\\text{B}$ melodic minor is $\\text{G}\\sharp$."
   },
   {
     "name": "Seventh chord",
@@ -185,15 +193,15 @@
   },
   {
     "name": "Slash chord",
-    "definition": "A chord (arguably a chord voicing) where the root note is replaced by one of the other chord tones of the chord. The notation uses a slash to indicate the new root, for example $\\text{C}/\\text{E}$ is $\\text{C}$ major with $\\text{E}$ as the root note. It is pronounced \"C over E\"."
+    "definition": "A chord whose bass note is specified separately, often a note other than the root. The notation uses a slash to indicate the new bass, for example $\\text{C}/\\text{F}$ is $\\text{C}$ major with $\\text{F}$ in the bass. It is pronounced \"C over F\"."
   },
   {
     "name": "Tertian chord",
-    "definition": "A chord with 4 chord tones."
+    "definition": "A chord formed by stacking thirds."
   },
   {
     "name": "Tetrad",
-    "definition": "A chord formed by stacking thirds."
+    "definition": "A chord with 4 chord tones."
   },
   {
     "name": "Tonic",
@@ -201,15 +209,15 @@
   },
   {
     "name": "Transposition",
-    "definition": "Transposing a melody, chord, or an entire musical piece means moving every note by a set interval. For example, transposing $\\text{D}\\flat$ dominant seventh up by 4 semitones yields $\\text{F}$ dominant seventh. Each chord tone was equally transposed: $\\text{D}\\flat\\rightarrow\\text{F}$, $\\text{F}\\rightarrow\\text{A}$, $\\text{A}\\flat\\rightarrow\\text{C}$, and $\\text{B}\\rightarrow\\text{E}\\flat$."
+    "definition": "Transposing a melody, chord, or an entire musical piece means moving every note by a set interval. For example, transposing $\\text{D}\\flat$ dominant seventh up by 4 semitones yields $\\text{F}$ dominant seventh. Each chord tone was equally transposed: $\\text{D}\\flat\\rightarrow\\text{F}$, $\\text{F}\\rightarrow\\text{A}$, $\\text{A}\\flat\\rightarrow\\text{C}$, and $\\text{C}\\flat\\rightarrow\\text{E}\\flat$."
   },
   {
     "name": "Triad",
-    "definition": "A chord with 3 chord tones."
+    "definition": "A chord with 3 chord tones. Triads are usually formed by stacking thirds."
   },
   {
     "name": "Tritone",
-    "definition": "The interval of 6 semitones."
+    "definition": "The interval of 6 semitones. It is an augmented fourth or diminished fifth."
   },
   {
     "name": "Whole step or Whole tone",
