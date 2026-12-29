@@ -1,4 +1,4 @@
-# I. The building blocks
+# The building blocks
 
 ## Notes
 _Notes_ are distinct sounds that act as the most basic building block of all music. They represent the pitch played by an instrument. In western musical theory, there are 12 distinct notes. The step between two adjacent notes is called a _semitone_. Two semitones are called a _whole tone_. _Sharpening_ a note indicates playing the note one semitone above, and is written using the $\sharp$ symbol. _Flattening_ indicates playing the note one semitone below, and is written using the $\flat$ symbol. Sharps and flats are called _accidentals_.
@@ -131,9 +131,6 @@ This table shows several interesting patterns. Firstly, we notice the alternatin
 A crucial concept to understand in music is _transposition_. The interval system explained above was based on $\text{C}$, meaning for example that $\text{D}$ was named a major second because it is the second note of the $\textbf{C}$ major scale. But many times, $\text{C}$ is not the reference note and as such any of the other 12 notes could be the "reference" note. This note is called the _tonic_, or the _first degree_. For example, choosing $\text{G}$ as the tonic results in $\text{C}$ being the perfect fourth of $\text{G}$, because $\text{C}$ is 5 semitones away from $\text{G}$.
 
 Transposition works with intervals, but also with any other set of notes. Chords, scales, modes (these are concepts which will be explained later), or entire musical pieces can also be transposed, just by keeping every interval between notes the same, but moving the tonic.
-
-> [!CENTER]
-> Continue to [II. Where the theory starts](../where-the-theory-starts/index.md) or go back to the [front-page](../index.md).
 
 [^1]: https://en.wikipedia.org/wiki/A440_(pitch_standard)
 [^2]: https://en.wikipedia.org/wiki/Musical_temperament

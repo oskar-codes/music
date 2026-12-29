@@ -32,5 +32,9 @@ done
 echo "-> Copying template files."
 cp -r template/. out/music/ && rm out/music/template.html || exit 1
 
+# Number the chapters, generate the table of contents and navigation, check links
+echo "-> Linking pages."
+node processing/link-pages.js || exit 1
+
 end_time=`date +%s%N`
 echo "Build finished in $(( (end_time - start_time) / 1000000 ))ms."

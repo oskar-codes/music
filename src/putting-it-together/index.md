@@ -1,4 +1,4 @@
-# V. Putting it together
+# Putting it together
 
 ## Chord progressions
 

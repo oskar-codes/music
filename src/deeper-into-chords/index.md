@@ -1,4 +1,4 @@
-# IV. Deeper into chords
+# Deeper into chords
 
 ## Advanced chords
 

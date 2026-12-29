@@ -1,4 +1,4 @@
-# III. The circle of fifths
+# The circle of fifths
 
 ## Introduction
 The _circle of fifths_ is a visual representation of the relationships between the 12 notes of the chromatic scale. It relates intervals, chords, and key signatures and is the foundation for understanding harmony. Practically, it can provide explanations as to why some intervals may sound dissonant, why some set of notes may sound "good" together, or how "bright" or "dark" a scale may feel.
@@ -93,5 +93,3 @@ This also happens to be true about the $\text{D}\flat$ and $\text{B}$ scale. $\t
 ### Chords
 
 
-> [!CENTER]
-> Continue to [IV. Deeper into scales](../deeper-into-scales/index.md) or go back to the [front-page](../index.md).

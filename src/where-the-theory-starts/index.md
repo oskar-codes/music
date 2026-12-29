@@ -1,4 +1,4 @@
-# II. Where the theory starts
+# Where the theory starts
 
 ## Scales
 A _Scale_ is a set of notes between one note and its octave. A scale can contain any number of notes chosen from the 12 notes of the _Chromatic scale_:
@@ -255,7 +255,3 @@ Inversions are a type of slash chord. A _slash chord_ is a chord where the root 
 
 > [!NOTE]
 > It can sometimes be useful to consider seventh chords as slash chords. For example, a $\text{C}$ major 7th chord can be seen as a $\text{E}$ minor chord with $\text{C}$ as bass note: $\text{Em}/\text{C}$, which is enharmonically equivalent to $\text{Cmaj7}$. This can also be applied to more advanced chords with further extensions and forms the basis of rootless voicings, which will be explored later.
-
-
-> [!CENTER]
-> Continue to [III. The Circle Of Fifths](../the-circle-of-fifths/index.md) or go back to the [front-page](../index.md).

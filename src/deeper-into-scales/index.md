@@ -1,7 +1,6 @@
-# III. Deeper into scales
+# Deeper into scales
 
 ## Modes
 
 
 ## Advanced scales
-
