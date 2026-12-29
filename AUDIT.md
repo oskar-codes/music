@@ -30,6 +30,7 @@ Written on 2026-12-29, and updated as things get fixed.
 - **Circle spelling:** the text and the figure in chapter IV now both use flats.
 - **Website:** pages have a title, and adapt to phones. Keyboards and circles shrink when they are wider than the page.
 - **Structure:** scales and chords are now separate chapters, and chapter I is now called Notes and intervals. Their folders have the same names.
+- **Pentatonics:** the major and minor pentatonic scales now have their own section in chapter II.
 
 ## 2. Explanations to strengthen
 
@@ -45,8 +46,6 @@ Written on 2026-12-29, and updated as things get fixed.
 
 **Seventh chords (III, [line 99](src/chords/index.md#L99)).** Triads get a table of their intervals, but seventh chords only get keyboards. Add the same table. The augmented major 7th also appears in the scale table without ever being shown.
 
-**Pentatonic (IV).** The minor pentatonic is used without being defined, and the major one only appears in passing. Both belong with the other scales, in chapter II.
-
 **Inversions (III, [line 164](src/chords/index.md#L164)).** The text explains C major, and then "see the below examples" shows A major, G minor and D major 7th. Show the C major inversions first.
 
 ## 3. Promises the book doesn't keep yet
@@ -56,7 +55,7 @@ Written on 2026-12-29, and updated as things get fixed.
 | [I, line 57](src/notes-and-intervals/index.md#L57) | Interval qualities are explained by the circle of fifths | Chapter IV never does it |
 | [I, line 60](src/notes-and-intervals/index.md#L60) | See "the section about advanced chords" | The link goes to an empty chapter |
 | [II, line 8](src/scales-and-keys/index.md#L8) | The circle explains why the major scale sounds good | Only partly covered |
-| [II, line 57](src/scales-and-keys/index.md#L57) | Modes are explained "in detail later" | Empty heading |
+| [II, line 73](src/scales-and-keys/index.md#L73) | Modes are explained "in detail later" | Empty heading |
 | [III, line 190](src/chords/index.md#L190) | Rootless voicings "will be explored later" | Nowhere yet |
 | [IV, line 4](src/the-circle-of-fifths/index.md#L4) | The circle explains how bright or dark a scale feels | Never mentioned again |
 
@@ -237,7 +236,6 @@ These are from memory, so check them against a lead sheet first.
 
 1. ~~Add the viewport and the page titles.~~ Done.
 2. ~~Split chapter II.~~ Done. Still to do in the new chapters:
-   - Scales and keys: the pentatonics.
    - Chords: chord notation, sixth chords, suspended chords, the seventh chord table, and the inversion figures (see [section 2](#2-explanations-to-strengthen)).
 3. Finish the circle of fifths: interval qualities, and chords. For chords, show that I, IV and V are neighbours, and that II-V-I moves counter-clockwise (D, G, C). This leads directly to chapter VI.
 4. Write Modes. It is short and the figures already exist.

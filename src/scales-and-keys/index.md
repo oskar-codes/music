@@ -52,6 +52,22 @@ This results in the intervals: $\text{W}-\text{H}-\text{W}-\text{W}-\text{W}-\te
 
 It can also be regarded as the $\text{C}$ major scale with a flattened third scale degree.
 
+## The major and minor pentatonic scales
+The major pentatonic scale is the same as the major scale, but with the fourth and seventh degrees removed. This leads to the interval set: $\text{W}-\text{W}-\text{WH}-\text{W}-\text{WH}$. This results in a scale with five notes, hence the name _pentatonic_.
+
+> [!PIANO]
+> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ major pentatonic scale", "highlightedNotes": ["C4", "D4", "E4", "G4", "A4", "C5"]}
+
+Similarly, we can construct the minor pentatonic scale by taking the natural minor scale and removing the second and sixth scale degrees, leading to the intervals: $\text{WH}-\text{W}-\text{W}-\text{WH}-\text{W}$.
+
+> [!PIANO]
+> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{A}$ minor pentatonic scale", "highlightedNotes": ["A3", "C4", "D4", "E4", "G4", "A4"]}
+
+You'll notice that the $\text{A}$ minor pentatonic scale contains the same notes as the $\text{C}$ major pentatonic scale. It is thus called its relative minor pentatonic scale, just like for natural minor scales and their relative major.
+
+> [!NOTE]
+> The choice of removed notes isn't arbitrary: in both of the above scales, they are $\text{F}$ and $\text{B}$. We will see later how [the circle of fifths](../the-circle-of-fifths/index.md) explains this specific choice.
+
 ## Important terminology
 ### Diatonic scales
 A _diatonic scale_ is a seven-note scale that contains five whole steps and two half steps, in which the two half steps are separated from each other by either two or three whole steps (i.e. they are maximally separated). The major scale and natural minor scale are diatonic scales. This is explained in detail [later](../deeper-into-scales/index.md#modes), but all modes of the major scale are also diatonic.
