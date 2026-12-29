@@ -2,15 +2,15 @@
 
 Written on 2026-12-29, and updated as things get fixed.
 
-- [Part 1](#part-1-audit) lists what is wrong or missing in the book today. It uses the current chapter numbers.
+- [Part 1](#part-1-audit) lists what is wrong or missing in the book today. It uses the current chapter numbers, which match the new structure for I to IV.
 - [Part 2](#part-2-architecture) describes the new structure, and gives every topic of [TODO.md](TODO.md) a place in it.
 
 ## Summary
 
-- **The written half is solid.** Chapters I to III hold about 4,800 words, with good figures and clear step-by-step examples. All the mistakes found are now fixed. What remains is a few [explanations](#2-explanations-to-strengthen) and the [website](#7-website).
-- **The other half is empty.** Chapters IV to VI contain only headings, but they are published and linked to.
-- **The current outline can't hold the TODO list.** 19 of its 26 topics would land in chapter VI, "Putting it together", which has two headings.
-- **The plan:** go from 6 to 13 chapters in 4 parts, ordered by what each topic requires. Most existing text stays as it is. The only written chapter to split is II.
+- **The written half is solid.** Chapters I to IV hold about 4,800 words, with good figures and clear step-by-step examples. All the mistakes found are now fixed. What remains is a few [explanations](#2-explanations-to-strengthen) and the [website](#7-website).
+- **The other half is empty.** Chapters V to VII contain only headings, but they are published and linked to.
+- **The remaining outline can't hold the TODO list.** 19 of its 26 topics would land in the last chapter, "Putting it together", which has two headings.
+- **The plan:** 13 chapters in 4 parts, ordered by what each topic requires. The first step is done: "Where the theory starts" is now split into Scales and keys (II) and Chords (III).
 
 ## Decisions
 
@@ -26,8 +26,10 @@ Written on 2026-12-29, and updated as things get fixed.
 
 - **Mistakes:** the triad table, the diminished intervals, the three wrong uses of "enharmonically equivalent", the note about scale degrees, the 14 keyboards with sharps instead of flats, and the interval table.
 - **Front page:** it now says that rhythm isn't covered, and no longer says that the order follows your own learning.
-- **Language:** the typos, the "e.g." used for "i.e.", and the repeated explanation of F and B in chapter III.
-- **Circle spelling:** the text and the figure in chapter III now both use flats.
+- **Language:** the typos, the "e.g." used for "i.e.", and the repeated explanation of F and B in chapter IV.
+- **Circle spelling:** the text and the figure in chapter IV now both use flats.
+- **Website:** pages have a title, and adapt to phones. Keyboards and circles shrink when they are wider than the page.
+- **Structure:** scales and chords are now separate chapters.
 
 ## 2. Explanations to strengthen
 
@@ -35,28 +37,28 @@ Written on 2026-12-29, and updated as things get fixed.
 
 **Interval table (I, [line 20](src/the-building-blocks/index.md#L20)).** The note column matches the major, minor and perfect names, but not the augmented and diminished ones. For example, an augmented unison is C to C♯, not C to D♭. A second note column would solve this.
 
-**Consonance and the circle (III, [line 29](src/the-circle-of-fifths/index.md#L29) and [line 89](src/the-circle-of-fifths/index.md#L89)).** "Close means consonant" works for the fifth (1 step), the semitone (5) and the tritone (6), but not in between. A major second is 2 steps away and a major third is 4, yet the third is more consonant. Present it as a tendency, and say where it fails.
+**Consonance and the circle (IV, [line 29](src/the-circle-of-fifths/index.md#L29) and [line 89](src/the-circle-of-fifths/index.md#L89)).** "Close means consonant" works for the fifth (1 step), the semitone (5) and the tritone (6), but not in between. A major second is 2 steps away and a major third is 4, yet the third is more consonant. Present it as a tendency, and say where it fails.
 
-**Root and tonic (I, [line 133](src/the-building-blocks/index.md#L133)).** "Tonic" is used for the reference note of any interval. Chapter II then uses "root" for chords and "tonic" for scales. Keep "tonic" for scales and keys.
+**Root and tonic (I, [line 133](src/the-building-blocks/index.md#L133)).** "Tonic" is used for the reference note of any interval. Chapter II then uses "tonic" for scales, and chapter III "root" for chords. Keep "tonic" for scales and keys.
 
-**"Degree" (III, [line 27](src/the-circle-of-fifths/index.md#L27)).** "Offset by three degrees" means three positions on the circle, not scale degrees. Use "positions" or "steps".
+**"Degree" (IV, [line 27](src/the-circle-of-fifths/index.md#L27)).** "Offset by three degrees" means three positions on the circle, not scale degrees. Use "positions" or "steps".
 
-**Seventh chords (II, [line 166](src/where-the-theory-starts/index.md#L166)).** Triads get a table of their intervals, but seventh chords only get keyboards. Add the same table. The augmented major 7th also appears in the scale table without ever being shown.
+**Seventh chords (III, [line 99](src/chords/index.md#L99)).** Triads get a table of their intervals, but seventh chords only get keyboards. Add the same table. The augmented major 7th also appears in the scale table without ever being shown.
 
-**Pentatonic (III).** The minor pentatonic is used without being defined, and the major one only appears in passing. Both belong with the other scales.
+**Pentatonic (IV).** The minor pentatonic is used without being defined, and the major one only appears in passing. Both belong with the other scales, in chapter II.
 
-**Inversions (II, [line 231](src/where-the-theory-starts/index.md#L231)).** The text explains C major, and then "see the below examples" shows A major, G minor and D major 7th. Show the C major inversions first.
+**Inversions (III, [line 164](src/chords/index.md#L164)).** The text explains C major, and then "see the below examples" shows A major, G minor and D major 7th. Show the C major inversions first.
 
 ## 3. Promises the book doesn't keep yet
 
 | Where | Promise | Status |
 |---|---|---|
-| [I, line 57](src/the-building-blocks/index.md#L57) | Interval qualities are explained by the circle of fifths | Chapter III never does it |
+| [I, line 57](src/the-building-blocks/index.md#L57) | Interval qualities are explained by the circle of fifths | Chapter IV never does it |
 | [I, line 60](src/the-building-blocks/index.md#L60) | See "the section about advanced chords" | The link goes to an empty chapter |
-| [II, line 9](src/where-the-theory-starts/index.md#L9) | The circle explains why the major scale sounds good | Only partly covered |
-| [II, line 58](src/where-the-theory-starts/index.md#L58) | Modes are explained "in detail later" | Empty heading |
-| [II, line 257](src/where-the-theory-starts/index.md#L257) | Rootless voicings "will be explored later" | Nowhere yet |
-| [III, line 4](src/the-circle-of-fifths/index.md#L4) | The circle explains how bright or dark a scale feels | Never mentioned again |
+| [II, line 8](src/where-the-theory-starts/index.md#L8) | The circle explains why the major scale sounds good | Only partly covered |
+| [II, line 57](src/where-the-theory-starts/index.md#L57) | Modes are explained "in detail later" | Empty heading |
+| [III, line 190](src/chords/index.md#L190) | Rootless voicings "will be explored later" | Nowhere yet |
+| [IV, line 4](src/the-circle-of-fifths/index.md#L4) | The circle explains how bright or dark a scale feels | Never mentioned again |
 
 The first one is worth keeping, because it works perfectly. Starting from C and counting steps on the circle:
 
@@ -69,10 +71,9 @@ The first one is worth keeping, because it works perfectly. Starting from C and 
 
 These still apply to the current chapters. The structure in [Part 2](#part-2-architecture) solves all of them.
 
-1. **Titles name a level, not a subject.** "Where the theory starts", "Deeper into scales", "Deeper into chords" and "Putting it together" don't tell a reader where to find anything. "The circle of fifths" does.
-2. **Chapter II is two chapters.** Scales and chords are each long enough to stand alone, and later chapters depend on them separately.
-3. **Chapter VI is a catch-all.** With the current outline, the TODO topics split as 3 for scales, 4 for chords, and 19 for "Putting it together".
-4. **Progressions come too late.** Extensions, substitutions and voicings are all answers to "what can I do with this progression?". Readers need the progression first.
+1. **Titles name a level, not a subject.** "Deeper into scales", "Deeper into chords" and "Putting it together" don't tell a reader where to find anything. "The circle of fifths" does.
+2. **The last chapter is a catch-all.** With the current outline, the TODO topics split as 3 for scales, 4 for chords, and 19 for "Putting it together".
+3. **Progressions come too late.** Extensions, substitutions and voicings are all answers to "what can I do with this progression?". Readers need the progression first.
 
 ## 5. Conventions
 
@@ -81,7 +82,7 @@ These still apply to the current chapters. The structure in [Part 2](#part-2-arc
 
 ## 6. Language
 
-- [III, lines 43 and 48](src/the-circle-of-fifths/index.md#L43) both explain that going clockwise adds sharps and going counter-clockwise adds flats, before and after the same figure. Line 48 could start directly at "This goes on until the F♯/G♭ scale".
+- [IV, lines 43 and 48](src/the-circle-of-fifths/index.md#L43) both explain that going clockwise adds sharps and going counter-clockwise adds flats, before and after the same figure. Line 48 could start directly at "This goes on until the F♯/G♭ scale".
 
 ## 7. Website
 
@@ -90,8 +91,6 @@ The site builds without errors or broken link warnings.
 | Priority | Problem | Fix |
 |---|---|---|
 | High | There is no sound. Readers can't hear a tritone, a mode or a cadence. | Make keyboards playable, with a button to play the highlighted notes. |
-| High | [template.html](template/template.html) has no viewport tag, so phones show a zoomed-out desktop page and the mobile styles don't apply. | `<meta name="viewport" content="width=device-width, initial-scale=1">` |
-| High | Pages have no `<title>`, so tabs, bookmarks and search results show the URL. | Fill it from the chapter title in `link-pages.js`. |
 | Medium | Empty chapters are published and appear in the table of contents. | Hide them, or mark them as "coming soon". |
 | Medium | The four seventh chord pages and the intervals page have no link back. | Add navigation to them too. |
 | Medium | No chapter links to the glossary. | Link a term the first time it appears. |
@@ -112,8 +111,8 @@ _What the materials are._
 | | Chapter | Content | Source |
 |---|---|---|---|
 | I | Notes and intervals | Notes, intervals, inversions, transposition | The building blocks |
-| II | Scales and keys | Major, the three minors, pentatonics, relative and parallel, degrees, key signatures | First half of Where the theory starts |
-| III | Chords | Triads, seventh chords, _sixth and suspended chords_, **chord notation**, chords in scales, inversions, slash chords | Second half of Where the theory starts |
+| II | Scales and keys | Major, the three minors, pentatonics, relative and parallel, degrees, key signatures | Scales and keys |
+| III | Chords | Triads, seventh chords, _sixth and suspended chords_, **chord notation**, chords in scales, inversions, slash chords | Chords |
 | IV | The circle of fifths | As today, plus interval qualities and the missing Chords section | The circle of fifths |
 | V | Modes | **Modes and brightness**, relative and parallel view, the sound of each mode | Deeper into scales |
 
@@ -179,7 +178,7 @@ _Everything applied._
 | Secondary dominants | IX | Treat any chord as a temporary I, and put its V before it |
 | Usage of diminished chords | X | As dominants without a root |
 | Kenny Barron voicing | VIII | Two stacks of fifths, a semitone apart |
-| Rootless voicings | VIII | From the note about Em/C, which moves to chapter III |
+| Rootless voicings | VIII | From the note about Em/C at the end of chapter III |
 | Open and closed voicings | VIII | Opens the chapter |
 | Clusters | VIII | Closes the chapter, as the opposite of open voicings |
 | Barry Harris scales | X | C6 and D°7 together give C, D, E, F, G, A♭, A, B. Needs sixth chords and diminished chords. |
@@ -230,14 +229,17 @@ These are from memory, so check them against a lead sheet first.
 ## Changes needed in the tooling
 
 - **Parts.** `chapters.json` is a flat list. Grouping it by part needs a small change in `link-pages.js`. Numbering can stay continuous.
-- **Folders.** Keep the existing folder names even when a title changes, so that links don't break. Scales can stay in `where-the-theory-starts`, and only chords move to a new folder.
-- **Wider keyboards.** Keyboards are fixed at 300px per octave, so three octaves (900px) are wider than the page (890px). Two-handed voicings such as Kenny Barron's need a size option, before chapter VIII.
+- **Folders.** Keep the existing folder names even when a title changes, so that links don't break. Scales and keys is still in `where-the-theory-starts` for this reason.
+- **Wider keyboards.** Keyboards take 300px per octave, and now shrink when they don't fit. Three octaves fit on a computer, but two-handed voicings such as Kenny Barron's will be hard to read on a phone. To solve before chapter VIII.
 - **Progression figure.** A row of keyboards that highlights the notes shared between chords, before chapter VI. It would serve every chapter after it.
 
 ## Suggested order of work
 
-1. Add the viewport and the page titles. Both are quick.
-2. Split chapter II, rename the chapters, and add chord notation, sixth chords and suspended chords. This is also the moment to handle the seventh chord table, the pentatonics and the inversions from [section 2](#2-explanations-to-strengthen).
+1. ~~Add the viewport and the page titles.~~ Done.
+2. ~~Split chapter II.~~ Done. Still to do in the new chapters:
+   - The building blocks: rename it to Notes and intervals. The empty chapters can be renamed when they are written.
+   - Scales and keys: the pentatonics.
+   - Chords: chord notation, sixth chords, suspended chords, the seventh chord table, and the inversion figures (see [section 2](#2-explanations-to-strengthen)).
 3. Finish the circle of fifths: interval qualities, and chords. For chords, show that I, IV and V are neighbours, and that II-V-I moves counter-clockwise (D, G, C). This leads directly to chapter VI.
 4. Write Modes. It is short and the figures already exist.
 5. Write Chord progressions, with sound and the progression figure. Everything after it depends on it.
