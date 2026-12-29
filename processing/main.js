@@ -143,76 +143,6 @@
           <div class="circle-of-fifths" data-width="${width}">
             <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
               <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="#555264" stroke-width="2"/>
-              <g fill="white" font-size="24" text-anchor="middle" dominant-baseline="middle">
-                ${
-                  // Notes around the circle
-                  Array.from({length: 12}).map((_, i) => {
-                    const angle = (i / 12) * 2 * Math.PI - Math.PI / 2;
-                    const x = cx + (radius - noteRadius) * Math.cos(angle);
-                    const y = cy + (radius - noteRadius) * Math.sin(angle);
-                    const noteName = [
-                      'C', 'G', 'D', 'A', 'E', 'B',
-                      'F# / Gb', 'Db', 'Ab', 'Eb', 'Bb', 'F'
-                    ][i];
-                    let note = "";
-                    if (i === 6) {
-                      note = '\\text{F}\\sharp / \\text{G}\\flat';
-                    } else {
-                      const modifier = noteName.includes('#') ? '\\sharp' :
-                                       noteName.includes('b') ? '\\flat' : '';
-                      const baseNote = noteName.replace('#', '').replace('b', '');
-                      note = `\\text{${baseNote}}${modifier}`;
-                    }
-                    const isHighlighted = highlightedNotes.includes(i);
-
-                    
-
-                    // Compute font size based on the size of the circle
-                    const normalFontSize = Math.max(16, Math.min(24, radius / 10));
-                    const relativeFontSize = Math.max(12, Math.min(20, radius / 12));
-
-                    let relativeMinor = "";
-                    if (showRelativeMinors) {
-                      const relMinorIndex = (i + 9) % 12;
-                      const relAngle = (relMinorIndex / 12) * 2 * Math.PI - Math.PI / 2;
-                      const relX = cx + (radius - noteRadius - 60) * Math.cos(relAngle);
-                      const relY = cy + (radius - noteRadius - 60) * Math.sin(relAngle);
-                      const relNoteName = [
-                        'a', 'e', 'b', 'f#', 'c#', 'g#',
-                        'd# / eflat', 'bflat', 'f', 'c', 'g', 'd'
-                      ][relMinorIndex];
-                      let relNote = "";
-                      if (relMinorIndex === 6) {
-                        relNote = '\\text{d}\\sharp / \\text{e}\\flat';
-                      } else {
-                        const relModifier = relNoteName.includes('#') ? '\\sharp' :
-                                           relNoteName.includes('flat') ? '\\flat' : '';
-                        const relBaseNote = relNoteName.replace('#', '').replace('flat', '');
-                        relNote = `\\text{${relBaseNote}}${relModifier}`;
-                      }
-                      const isRelHighlighted = highlightedRelativeMinors.includes(relMinorIndex);
-
-
-                      relativeMinor = `
-                        <foreignObject x="${relX - 30}" y="${relY - 20}" width="60" height="40" style="overflow: visible;">
-                          <div ${isRelHighlighted ? 'class="highlighted-note"' : ''} xmlns="http://www.w3.org/1999/xhtml" style="color: white; font-size: ${relativeFontSize}px; text-align: center;">
-                            $${relNote}$
-                          </div>
-                        </foreignObject>
-                      `;
-                    }
-
-                    return `
-                      <foreignObject x="${x - 40}" y="${y - 20}" width="80" height="40" style="overflow: visible;">
-                        <div ${isHighlighted ? 'class="secondary-highlighted-note"' : ''} xmlns="http://www.w3.org/1999/xhtml" style="color: white; font-size: ${normalFontSize}px; text-align: center;">
-                          $${note}$
-                        </div>
-                      </foreignObject>
-                      ${relativeMinor}
-                    `;
-                  }).join('')
-                }
-              </g>
               ${
                 // Separators between notes
                 showSeparators ? `
@@ -251,6 +181,70 @@
                 }
               </g>
             </svg>
+            <div class="notes-container" style="width: ${width}px; height: ${height}px;">
+              ${
+                // Notes around the circle. They are on top of the SVG instead of in a foreignObject,
+                // because Safari doesn't apply the zoom of fitFigures() there.
+                Array.from({length: 12}).map((_, i) => {
+                  const angle = (i / 12) * 2 * Math.PI - Math.PI / 2;
+                  const x = cx + (radius - noteRadius) * Math.cos(angle);
+                  const y = cy + (radius - noteRadius) * Math.sin(angle);
+                  const noteName = [
+                    'C', 'G', 'D', 'A', 'E', 'B',
+                    'F# / Gb', 'Db', 'Ab', 'Eb', 'Bb', 'F'
+                  ][i];
+                  let note = "";
+                  if (i === 6) {
+                    note = '\\text{F}\\sharp / \\text{G}\\flat';
+                  } else {
+                    const modifier = noteName.includes('#') ? '\\sharp' :
+                                     noteName.includes('b') ? '\\flat' : '';
+                    const baseNote = noteName.replace('#', '').replace('b', '');
+                    note = `\\text{${baseNote}}${modifier}`;
+                  }
+                  const isHighlighted = highlightedNotes.includes(i);
+
+                  // Compute font size based on the size of the circle
+                  const normalFontSize = Math.max(16, Math.min(24, radius / 10));
+                  const relativeFontSize = Math.max(12, Math.min(20, radius / 12));
+
+                  let relativeMinor = "";
+                  if (showRelativeMinors) {
+                    const relMinorIndex = (i + 9) % 12;
+                    const relAngle = (relMinorIndex / 12) * 2 * Math.PI - Math.PI / 2;
+                    const relX = cx + (radius - noteRadius - 60) * Math.cos(relAngle);
+                    const relY = cy + (radius - noteRadius - 60) * Math.sin(relAngle);
+                    const relNoteName = [
+                      'a', 'e', 'b', 'f#', 'c#', 'g#',
+                      'd# / eflat', 'bflat', 'f', 'c', 'g', 'd'
+                    ][relMinorIndex];
+                    let relNote = "";
+                    if (relMinorIndex === 6) {
+                      relNote = '\\text{d}\\sharp / \\text{e}\\flat';
+                    } else {
+                      const relModifier = relNoteName.includes('#') ? '\\sharp' :
+                                         relNoteName.includes('flat') ? '\\flat' : '';
+                      const relBaseNote = relNoteName.replace('#', '').replace('flat', '');
+                      relNote = `\\text{${relBaseNote}}${relModifier}`;
+                    }
+                    const isRelHighlighted = highlightedRelativeMinors.includes(relMinorIndex);
+
+                    relativeMinor = `
+                      <div class="note-name ${isRelHighlighted ? 'highlighted-note' : ''}" style="left: ${relX - 30}px; top: ${relY - 20}px; width: 60px; font-size: ${relativeFontSize}px;">
+                        $${relNote}$
+                      </div>
+                    `;
+                  }
+
+                  return `
+                    <div class="note-name ${isHighlighted ? 'secondary-highlighted-note' : ''}" style="left: ${x - 40}px; top: ${y - 20}px; width: 80px; font-size: ${normalFontSize}px;">
+                      $${note}$
+                    </div>
+                    ${relativeMinor}
+                  `;
+                }).join('')
+              }
+            </div>
             <div class="svg-container keys-container" style="width: ${width}px; height: ${height}px;">
               ${
                 // Key signatures around the circle
