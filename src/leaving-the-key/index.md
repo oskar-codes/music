@@ -9,3 +9,5 @@
 ## Chromatic mediants
 
 ## Modulation
+
+## Coltrane changes

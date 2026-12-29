@@ -113,16 +113,16 @@ _How chords follow each other, and how to play them._
 |---|---|---|---|
 | VI | Chord progressions | _Chord function_, tension and the tritone, **cadences**, _II-V-I in major and minor_, III and VI as substitutes for I (**diatonic mediants**), **turnarounds**, _guide tones_ and first **voice leading** | To write |
 | VII | Extended chords | Anatomy of a major, minor and dominant chord, **each extension and its use**, chords are scales, _notes to avoid_, **arpeggios** | To write |
-| VIII | Voicings | **Open and closed**, _shells_, **rootless**, **Kenny Barron**, **clusters**, **voice leading** a full II-V-I | To write |
+| VIII | Voicings | **Which notes to play**, **open and closed**, **drop 2**, _shells_, **rootless**, **voice leading** a full II-V-I, **upper structures**, **quartal**, **Kenny Barron**, **clusters** | To write |
 
 ### Part 3: Chromatic harmony
 _How to use the notes outside the key._
 
 | | Chapter | Content | Status |
 |---|---|---|---|
-| IX | Dominant chords | **Secondary dominants**, **shared tritones and the tritone substitution**, **descending tritones**, **altered chords**, _the altered and Lydian dominant scales_ | To write |
-| X | Diminished chords and symmetry | **Uses of diminished chords**, **passing chords**, _line clichés_, **diminished and augmented scales**, _whole tone scale_, **Barry Harris scales** | To write |
-| XI | Leaving the key | **Picardy third**, **modal interchange**, **backdoor**, **chromatic mediants**, **modulation** | To write |
+| IX | Dominant chords | **Secondary dominants** and their **related II-V**, **shared tritones and the tritone substitution**, **descending tritones**, **altered chords**, **modes of the minor scales**, _the altered and Lydian dominant scales_ | To write |
+| X | Diminished chords and symmetry | **Uses of diminished chords**, **passing chords**, _line clichés_, **pedal points**, **diminished and augmented scales**, _whole tone scale_, **Barry Harris scales** | To write |
+| XI | Leaving the key | **Picardy third**, **modal interchange**, **backdoor**, **chromatic mediants**, **modulation**, **Coltrane changes** | To write |
 
 ### Part 4: Real music
 _Everything applied._
@@ -130,7 +130,7 @@ _Everything applied._
 | | Chapter | Content | Status |
 |---|---|---|---|
 | XII | The blues | _12-bar form_, dominant chords as tonic, **blues** scale, from basic to jazz blues | To write |
-| XIII | Analyzing standards | _Song forms_, a method for analyzing a tune, **examples from standards** | To write |
+| XIII | Working with standards | _Song forms_, a method for analyzing a tune, **examples from standards**, **reharmonization** | To write |
 
 ## Why this order
 
@@ -158,7 +158,7 @@ _Everything applied._
 |---|---|---|
 | Modes, brightness | V | The shifting window on the circle |
 | Modulation | XI | A borrowed chord that doesn't come back. Start with neighbouring keys, using the tip already in chapter IV. |
-| Voice leading | VI, VIII | First with two notes (the 3rd and the 7th), then with full voicings |
+| Voice leading | VI, VIII | First with two notes (the 3rd and the 7th), then with full voicings, right after the rootless ones |
 | Augmented and diminished scales | X | From the symmetry of the chords: 3 diminished 7th chords and 4 augmented triads cover all 12 notes |
 | Common chords and extensions | VII | One chord type at a time, adding one extension at a time |
 | Perfect, deceptive and plagal cadences | VI | As ways to answer the tension of V |
@@ -166,10 +166,16 @@ _Everything applied._
 | Descending tritones | IX | G7, C7, F7: the roots follow the circle while B-F, B♭-E, A-E♭ descend by semitones |
 | Backdoor | XI | IVm7 and ♭VII7, borrowed from the parallel minor. It is a substitution for V, but a borrowed one, so it belongs here with a link from IX. |
 | Secondary dominants | IX | Treat any chord as a temporary I, and put its V before it |
+| Related II-V | IX | Put the II before a secondary dominant as well: Em7♭5 - A7 - Dm7 |
+| Modes of the minor scales | IX | Just before the scales for dominant chords. In melodic minor, the 4th mode is Lydian dominant and the 7th is the altered scale. The 5th mode of harmonic minor suits V7♭9 in a minor II-V-I. |
 | Usage of diminished chords | X | As dominants without a root |
 | Kenny Barron voicing | VIII | Two stacks of fifths, a semitone apart |
 | Rootless voicings | VIII | From the note about Em/C at the end of chapter III |
-| Open and closed voicings | VIII | Opens the chapter |
+| Which notes to play | VIII | Opens the chapter. The 3rd and 7th define the chord, while the root and 5th can often go. Close intervals sound muddy in the low register. |
+| Open and closed voicings | VIII | By spreading the same notes over more than an octave |
+| Drop 2 voicings | VIII | The usual way from closed to open: C-E-G-B becomes G-C-E-B |
+| Upper structures | VIII, IX | A triad over a dominant chord: D over C7 gives the 9, ♯11 and 13. Comes back in IX with altered chords. |
+| Quartal voicings | VIII | Just before Kenny Barron, since fourths are inverted fifths. E-A-D-G-C is the whole C major pentatonic scale, and G-C-F is an inversion of Csus4. |
 | Clusters | VIII | Closes the chapter, as the opposite of open voicings |
 | Barry Harris scales | X | C6 and D°7 together give C, D, E, F, G, A♭, A, B. Needs sixth chords and diminished chords. |
 | Blues | XII | The first tune the reader can play in full |
@@ -181,7 +187,10 @@ _Everything applied._
 | Turnarounds | VI | I-VI-II-V, then III-VI-II-V. See the running example below. |
 | Picardy third | XI | Opens the chapter as the simplest borrowed chord: a minor piece ending on a major I |
 | Passing chords | X | Diminished chords connecting two diatonic ones |
+| Pedal points | X | The mirror of line clichés: the bass stays while the chords move |
 | Chromatic and diatonic mediants | VI, XI | Diatonic ones are the usual substitutes for I. Chromatic ones come after modal interchange. |
+| Coltrane changes | XI | Closes the chapter. Three keys a major third apart, each reached through its V: Cmaj7 - E♭7 - A♭maj7 - B7 - Emaj7 - G7 - Cmaj7. The tonics form an augmented triad, see X. |
+| Reharmonization | XIII | Closes the book, by applying Part 3 to a simple tune. The running example below already does this to a turnaround. |
 | Chord notation | III | A reference table, placed before the first chord symbol is used |
 
 ## A running example

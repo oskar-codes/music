@@ -6,6 +6,8 @@
 
 ## Line clichés
 
+## Pedal points
+
 ## Symmetrical scales
 
 ### The diminished scales
