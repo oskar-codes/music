@@ -15,7 +15,7 @@ Let's see an example. We denote a semitone (half-step) as $\text{H}$ and a whole
 We can apply the same set of intervals to another tonic, using transposition. Starting for example from $\text{E}\flat$, we get the $\text{E}\flat$ major scale:
 
 > [!PIANO]
-> {"startNote": "C4", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{E}\\\flat$ major scale", "highlightedNotes": ["D#4", "F4", "G4", "G#4", "A#4", "C5", "D5", "D#5"]}
+> {"startNote": "C4", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{E}\\\flat$ major scale", "highlightedNotes": ["D#4", "F4", "G4", "G#4", "A#4", "C5", "D5", "D#5"], "play": "arpeggio"}
 
 > [!NOTE]
 > The notes here are denoted with flats ($\flat$) instead of sharps ($\sharp$). This avoids having two notes with the same name: with sharps, the scale would for example contain $\text{G}$ and $\text{G}\sharp$. With flats instead, it contains $\text{G}$ and $\text{A}\flat$, avoiding the same note name.
@@ -28,7 +28,7 @@ The minor scale is defined with intervals as: $\text{W}-\text{H}-\text{W}-\text{
 For example, here is the $\text{C}$ minor scale:
 
 > [!PIANO]
-> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "G#4", "A#4", "C5"]}
+> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "G#4", "A#4", "C5"], "play": "arpeggio"}
 
 As you might have noticed, it contains the same notes as in the $\text{E}\flat$ major scale. Hence, we say that $\text{C}$ minor is the _relative minor_ of $\text{E}\flat$ major and $\text{E}\flat$ major is the _relative major_ of $\text{C}$ minor.
 
@@ -40,7 +40,7 @@ The harmonic minor scale is the same as the minor scale, but with a _raised_ sev
 This results in the intervals: $\text{W}-\text{H}-\text{W}-\text{W}-\text{H}-\text{WH}-\text{H}$. Where $\text{WH}$ denotes a whole step plus a half step, i.e. 3 semitones.
 
 > [!PIANO]
-> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ harmonic minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "G#4", "B4", "C5"]}
+> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ harmonic minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "G#4", "B4", "C5"], "play": "arpeggio"}
 
 ## The melodic minor scale
 The melodic minor scale is the same as the harmonic minor scale, but with an additional raised sixth scale degree. In $\text{C}$ harmonic minor, the sixth is $\text{A}\flat$, whereas in $\text{C}$ melodic minor, the sixth is $\text{A}$.
@@ -48,7 +48,7 @@ The melodic minor scale is the same as the harmonic minor scale, but with an add
 This results in the intervals: $\text{W}-\text{H}-\text{W}-\text{W}-\text{W}-\text{W}-\text{H}$.
 
 > [!PIANO]
-> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ melodic minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "A4", "B4", "C5"]}
+> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ melodic minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "A4", "B4", "C5"], "play": "arpeggio"}
 
 It can also be regarded as the $\text{C}$ major scale with a flattened third scale degree.
 
@@ -56,12 +56,12 @@ It can also be regarded as the $\text{C}$ major scale with a flattened third sca
 The major pentatonic scale is the same as the major scale, but with the fourth and seventh degrees removed. This leads to the interval set: $\text{W}-\text{W}-\text{WH}-\text{W}-\text{WH}$. This results in a scale with five notes, hence the name _pentatonic_.
 
 > [!PIANO]
-> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ major pentatonic scale", "highlightedNotes": ["C4", "D4", "E4", "G4", "A4", "C5"]}
+> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ major pentatonic scale", "highlightedNotes": ["C4", "D4", "E4", "G4", "A4", "C5"], "play": "arpeggio"}
 
 Similarly, we can construct the minor pentatonic scale by taking the natural minor scale and removing the second and sixth scale degrees, leading to the intervals: $\text{WH}-\text{W}-\text{W}-\text{WH}-\text{W}$.
 
 > [!PIANO]
-> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{A}$ minor pentatonic scale", "highlightedNotes": ["A3", "C4", "D4", "E4", "G4", "A4"]}
+> {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{A}$ minor pentatonic scale", "highlightedNotes": ["A3", "C4", "D4", "E4", "G4", "A4"], "play": "arpeggio"}
 
 You'll notice that the $\text{A}$ minor pentatonic scale contains the same notes as the $\text{C}$ major pentatonic scale. It is thus called its relative minor pentatonic scale, just like for natural minor scales and their relative major.
 

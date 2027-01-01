@@ -21,22 +21,22 @@ Major, Minor, Augmented and Diminished are called chord _qualities_. Along with 
 <div style="display: flex; flex-wrap: wrap;">
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{C}$ major triad", "secondaryHighlightedNotes": ["C4", "E4", "G4"]}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{C}$ major triad", "secondaryHighlightedNotes": ["C4", "E4", "G4"], "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{C}$ minor triad", "secondaryHighlightedNotes": ["C4", "D#4", "G4"], "useFlats": true}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{C}$ minor triad", "secondaryHighlightedNotes": ["C4", "D#4", "G4"], "useFlats": true, "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{C}$ augmented triad", "secondaryHighlightedNotes": ["C4", "E4", "G#4"]}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{C}$ augmented triad", "secondaryHighlightedNotes": ["C4", "E4", "G#4"], "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{C}$ diminished triad", "secondaryHighlightedNotes": ["C4", "D#4", "F#4"], "useFlats": true}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{C}$ diminished triad", "secondaryHighlightedNotes": ["C4", "D#4", "F#4"], "useFlats": true, "play": "arpeggio+block"}
   </blockquote>
 </div>
 
@@ -53,12 +53,12 @@ As shown above, a chord built with a minor third followed by a major third is a 
 <div style="display: flex; flex-wrap: wrap;">
   <blockquote>
     [!PIANO]
-    {"startNote": "C3", "octaves": 1, "displayNoteNames": true, "useFlats": true, "label": "The $\\text{C}$ major scale", "highlightedNotes": ["C3", "D3", "E3", "F3", "G3", "A3", "B3"]}
+    {"startNote": "C3", "octaves": 1, "displayNoteNames": true, "useFlats": true, "label": "The $\\text{C}$ major scale", "highlightedNotes": ["C3", "D3", "E3", "F3", "G3", "A3", "B3"], "play": "arpeggio"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C3", "octaves": 1, "displayNoteNames": true, "useFlats": true, "label": "The $\\text{III}$ chord of $\\text{C}$ major: $\\text{E}$ minor", "secondaryHighlightedNotes": ["E3", "G3", "B3"]}
+    {"startNote": "C3", "octaves": 1, "displayNoteNames": true, "useFlats": true, "label": "The $\\text{III}$ chord of $\\text{C}$ major: $\\text{E}$ minor", "secondaryHighlightedNotes": ["E3", "G3", "B3"], "play": "arpeggio+block"}
   </blockquote>
 </div>
 
@@ -72,12 +72,12 @@ Two stacked minor thirds form a diminished chord, meaning the $\text{II}$ of $\t
 <div style="display: flex; flex-wrap: wrap;">
   <blockquote>
     [!PIANO]
-    {"startNote": "E3", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{E}$ minor scale", "highlightedNotes": ["E3", "F#3", "G3", "A3", "B3", "C4", "D4"]}
+    {"startNote": "E3", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{E}$ minor scale", "highlightedNotes": ["E3", "F#3", "G3", "A3", "B3", "C4", "D4"], "play": "arpeggio"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "E3", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{II}$ chord of $\\text{E}$ minor: $\\text{F}\\sharp$ diminished", "secondaryHighlightedNotes": ["F#3", "A3", "C4"]}
+    {"startNote": "E3", "octaves": 1, "displayNoteNames": true, "label": "The $\\text{II}$ chord of $\\text{E}$ minor: $\\text{F}\\sharp$ diminished", "secondaryHighlightedNotes": ["F#3", "A3", "C4"], "play": "arpeggio+block"}
   </blockquote>
 </div>
 
@@ -104,32 +104,32 @@ Below are the most common seventh chords, with $\text{C}$ as root note.
 <div style="display: flex; flex-wrap: wrap;">
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ major 7th", "secondaryHighlightedNotes": ["C4", "E4", "G4", "B4"]}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ major 7th", "secondaryHighlightedNotes": ["C4", "E4", "G4", "B4"], "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ dominant 7th (or $\\text{C}$ major minor 7th)", "secondaryHighlightedNotes": ["C4", "E4", "G4", "A#4"], "useFlats": true}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ dominant 7th (or $\\text{C}$ major minor 7th)", "secondaryHighlightedNotes": ["C4", "E4", "G4", "A#4"], "useFlats": true, "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ minor major 7th", "secondaryHighlightedNotes": ["C4", "D#4", "G4", "B4"], "useFlats": true}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ minor major 7th", "secondaryHighlightedNotes": ["C4", "D#4", "G4", "B4"], "useFlats": true, "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ minor 7th", "secondaryHighlightedNotes": ["C4", "D#4", "G4", "A#4"], "useFlats": true}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ minor 7th", "secondaryHighlightedNotes": ["C4", "D#4", "G4", "A#4"], "useFlats": true, "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ minor 7th flat five (or $\\text{C}$ half-diminished)", "secondaryHighlightedNotes": ["C4", "D#4", "F#4", "A#4"], "useFlats": true}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ minor 7th flat five (or $\\text{C}$ half-diminished)", "secondaryHighlightedNotes": ["C4", "D#4", "F#4", "A#4"], "useFlats": true, "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ diminished 7th (or $\\text{C}$ fully-diminished)", "secondaryHighlightedNotes": ["C4", "D#4", "F#4", "A4"], "useFlats": true}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{C}$ diminished 7th (or $\\text{C}$ fully-diminished)", "secondaryHighlightedNotes": ["C4", "D#4", "F#4", "A4"], "useFlats": true, "play": "arpeggio+block"}
   </blockquote>
 </div>
 
@@ -137,10 +137,10 @@ Below are the most common seventh chords, with $\text{C}$ as root note.
 Like triads, seventh chords also appear in scales. For example the $\text{VI}$ of a major scale is a minor seventh chord. See the below example in $\text{D}\flat$ major.
 
 > [!PIANO]
-> {"startNote": "C4", "octaves": 2, "displayNoteNames": true, "label": "$\\\text{D}\\\flat$ major scale", "highlightedNotes": ["C#4", "D#4", "F4", "F#4", "G#4", "A#4", "C5", "C#5", "D#5", "F5", "F#5", "G#5", "A#5"], "useFlats": true}
+> {"startNote": "C4", "octaves": 2, "displayNoteNames": true, "label": "$\\\text{D}\\\flat$ major scale", "highlightedNotes": ["C#4", "D#4", "F4", "F#4", "G#4", "A#4", "C5", "C#5", "D#5", "F5", "F#5", "G#5", "A#5"], "useFlats": true, "play": "arpeggio"}
 
 > [!PIANO]
-> {"startNote": "C4", "octaves": 2, "displayNoteNames": true, "label": "A seventh chord formed on the $\\\text{VI}$ of $\\\text{D}\\\flat$ major: $\\\text{B}\\\flat$ minor 7th.", "secondaryHighlightedNotes": ["A#4", "C#5", "F5", "G#5"], "useFlats": true}
+> {"startNote": "C4", "octaves": 2, "displayNoteNames": true, "label": "A seventh chord formed on the $\\\text{VI}$ of $\\\text{D}\\\flat$ major: $\\\text{B}\\\flat$ minor 7th.", "secondaryHighlightedNotes": ["A#4", "C#5", "F5", "G#5"], "useFlats": true, "play": "arpeggio+block"}
 
 The following table shows the quality of the seventh chord formed at each scale degree in each of the four scales.
 
@@ -172,17 +172,17 @@ The chords shown above were all in _root position_. That is, the lowest note of 
 <div style="display: flex; flex-wrap: wrap;">
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{A}$ Major 1st inversion", "secondaryHighlightedNotes": ["C#4", "E4", "A4"]}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{A}$ Major 1st inversion", "secondaryHighlightedNotes": ["C#4", "E4", "A4"], "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{G}$ Minor 2nd inversion", "secondaryHighlightedNotes": ["D4", "G4", "A#4"], "useFlats": true}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{G}$ Minor 2nd inversion", "secondaryHighlightedNotes": ["D4", "G4", "A#4"], "useFlats": true, "play": "arpeggio+block"}
   </blockquote>
 
   <blockquote>
     [!PIANO]
-    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{D}$ Major 7th 3rd inversion", "secondaryHighlightedNotes": ["C#4", "D4", "F#4", "A4"]}
+    {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\text{D}$ Major 7th 3rd inversion", "secondaryHighlightedNotes": ["C#4", "D4", "F#4", "A4"], "play": "arpeggio+block"}
   </blockquote>
 </div>
 
@@ -190,7 +190,7 @@ The chords shown above were all in _root position_. That is, the lowest note of 
 Inversions are a type of slash chord. A _slash chord_ is a chord where the root is not the bass note, and can be any other note of the chromatic scale. It is called a slash chord due to its notation: the chord is written first, followed by a slash and then the bass note. For example, $\text{C}/\text{E}$ is a $\text{C}$ major chord with $\text{E}$ as bass note, which is the same as $\text{C}$ major 1st inversion.
 
 > [!PIANO]
-> {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\\text{E}/\\\text{D}$ chord. The chord itself can be seen as an $\\\text{E7}$ chord.", "highlightedNotes": ["D4"], "secondaryHighlightedNotes": ["E4", "G#4", "B4"]}
+> {"startNote": "C4", "octaves": 1, "displayNoteNames": true, "label": "$\\\text{E}/\\\text{D}$ chord. The chord itself can be seen as an $\\\text{E7}$ chord.", "highlightedNotes": ["D4"], "secondaryHighlightedNotes": ["E4", "G#4", "B4"], "play": "arpeggio+block"}
 
 > [!NOTE]
 > It can sometimes be useful to consider seventh chords as slash chords. For example, a $\text{C}$ major 7th chord can be seen as an $\text{E}$ minor chord with $\text{C}$ as bass note: $\text{Em}/\text{C}$, which contains the same notes as $\text{Cmaj7}$. This can also be applied to more advanced chords with further extensions and forms the basis of rootless voicings, which will be explored later.
