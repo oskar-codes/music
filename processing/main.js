@@ -5,6 +5,93 @@
     Object.values(processes).forEach(p => p());
     window.addEventListener('resize', processes.fitFigures);
   });
+
+  const playModes = ['arpeggio', 'block', 'arpeggio+block'];
+
+  // Load Tone.js once, and only on the pages that need it
+  let tone;
+  const loadTone = () => tone ??= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = '/music/tone/Tone.js';
+    script.onload = resolve;
+    script.onerror = () => {
+      tone = undefined; // Try again on the next click
+      reject(new Error('Could not load Tone.js'));
+    };
+    document.head.appendChild(script);
+  });
+
+  // Load the piano samples once, the first time something is played
+  let piano;
+  const loadPiano = () => piano ??= new Promise((resolve, reject) => {
+    const urls = {};
+    for (const note of ['C3', 'D#3', 'F#3', 'A3', 'C4', 'D#4', 'F#4', 'A4', 'C5', 'D#5', 'F#5', 'A5', 'C6']) {
+      urls[note] = `${note.replace('#', 's')}.mp3`;
+    }
+    const sampler = new Tone.Sampler({
+      urls,
+      baseUrl: '/music/tone/samples/',
+      release: 0.5,
+      volume: 0,
+      onload: () => resolve(sampler),
+      onerror: error => {
+        piano = undefined;
+        reject(error);
+      }
+    }).toDestination();
+  });
+
+  // Play notes one by one going up (arpeggio), together (block), or both in a row (arpeggio+block),
+  // and light up their keys on the given keyboard
+  let timers = [];
+  let playCount = 0;
+  async function playNotes(notes, mode, keyboard) {
+    const id = ++playCount;
+    await loadTone();
+    await Tone.start(); // Browsers only allow sound after a click
+    Tone.getContext().lookAhead = 0; // Play right away, in sync with the keys
+    const sampler = await loadPiano();
+    if (id !== playCount) return; // Something else was played while loading
+
+    // Stop what is still playing
+    timers.forEach(clearTimeout);
+    timers = [];
+    sampler.releaseAll();
+    document.querySelectorAll('.piano .playing').forEach(key => key.classList.remove('playing'));
+
+    const press = (...notes) => {
+      sampler.triggerAttack(notes);
+      setPlaying(notes, true);
+    };
+    const release = (...notes) => {
+      sampler.triggerRelease(notes);
+      setPlaying(notes, false);
+    };
+    // Search inside the keyboard, because every keyboard uses the same ids for its keys
+    const setPlaying = (notes, playing) => {
+      for (const key of keyboard.querySelectorAll('li')) {
+        if (notes.includes(key.id)) key.classList.toggle('playing', playing);
+      }
+    };
+
+    const midi = note => Tone.Frequency(note).toMidi();
+    const sorted = [...new Set(notes)].sort((a, b) => midi(a) - midi(b));
+    const at = (time, callback) => timers.push(setTimeout(callback, time));
+
+    let time = 0;
+    if (mode.includes('arpeggio')) {
+      for (const note of sorted) {
+        at(time, () => press(note));
+        time += 350;
+        at(time, () => release(note));
+      }
+      time += 150;
+    }
+    if (mode.includes('block')) {
+      at(time, () => press(...sorted));
+      at(time + 2000, () => release(...sorted));
+    }
+  }
   
   // Turn a title into an id usable in links
   const slugify = text => text.toLowerCase().replace(/ /g, '-').replace(/[^a-z0-9-]/g, '');
@@ -41,7 +128,8 @@
           secondaryHighlightedNotes = [],
           displayNoteNames = false,
           label = "",
-          useFlats = false
+          useFlats = false,
+          play = ""
         } = data;
 
         const container = document.createElement('div');
@@ -57,6 +145,20 @@
           p.className = 'figure-label';
           p.textContent = label;
           container.appendChild(p);
+        }
+
+        if (playModes.includes(play)) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'play-button';
+          button.innerHTML = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3 1.5v13l11-6.5z" fill="currentColor"/></svg>Play';
+          button.addEventListener('click', () => {
+            playNotes([...highlightedNotes, ...secondaryHighlightedNotes], play, div).catch(console.error);
+          });
+          container.appendChild(button);
+          loadTone().catch(console.error);
+        } else if (play !== '') {
+          console.warn(`Unknown play mode "${play}". Use one of: ${playModes.join(', ')}`);
         }
 
         blockquote.parentNode.insertBefore(container, blockquote);
@@ -142,7 +244,7 @@
         blockquote.outerHTML = `
           <div class="circle-of-fifths" data-width="${width}">
             <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="#555264" stroke-width="2"/>
+              <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="var(--cof-line)" stroke-width="2"/>
               ${
                 // Separators between notes
                 showSeparators ? `
@@ -154,7 +256,7 @@
                       const y1 = cy + (radius + 40) * Math.sin(angle);
                       const x2 = cx - (radius + 40) * Math.cos(angle);
                       const y2 = cy - (radius + 40) * Math.sin(angle);
-                      return `<line stroke-linecap="round" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#4f4c5e" stroke-width="2"/>`;
+                      return `<line stroke-linecap="round" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--cof-line)" stroke-width="2"/>`;
                     }).join('')
                   }
                 </g>
@@ -278,7 +380,9 @@
       for (const figure of document.querySelectorAll('.piano, .circle-of-fifths')) {
         const { paddingLeft, paddingRight } = getComputedStyle(figure.parentElement);
         const available = figure.parentElement.clientWidth - parseFloat(paddingLeft) - parseFloat(paddingRight);
-        figure.style.zoom = Math.min(1, available / figure.dataset.width);
+        const zoom = Math.min(1, available / figure.dataset.width);
+        figure.style.zoom = zoom;
+        figure.style.setProperty('--figure-zoom', zoom);
       }
     },
 

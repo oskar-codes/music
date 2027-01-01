@@ -1374,6 +1374,7 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
 :root {
   --piano-highlight-color: #78cbcbff;
   --piano-secondary-highlight-color: #8fe276ff;
+  --cof-line: #4f4c5e;
 }
 
 .outlined {
@@ -1396,6 +1397,32 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
 .figure-label {
   color: var(--fgColor-muted);
   text-align: center;
+}
+
+.play-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 14px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--borderColor-default);
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: calc(-1 * var(--base-size-16));
+  /* Keep the button easy to tap when the figure is shrunk */
+  zoom: calc(1 / var(--figure-zoom, 1));
+}
+
+.play-button:hover {
+  border-color: var(--fgColor-muted);
+}
+
+/* Key being played */
+.piano li.playing {
+  filter: brightness(0.7);
 }
 
 .piano li::after {
@@ -1430,7 +1457,7 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   position: absolute;
   margin-top: 3px;
   text-align: center;
-  color: white;
+  color: var(--fgColor-default);
 }
 
 .circle-of-fifths .highlighted-note {
@@ -1442,8 +1469,8 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
 }
 
 .svg-container polyline, .svg-container use {
-  stroke: white !important;
-  fill: white !important;
+  stroke: var(--fgColor-default) !important;
+  fill: var(--fgColor-default) !important;
 }
 
 .keys-container {
@@ -1482,18 +1509,15 @@ nav.bottom-bar > div {
 }
 
 @media (prefers-color-scheme: light) {
-  .circle-of-fifths circle {
-    stroke: black !important;
-  }
-  .circle-of-fifths line {
-    stroke: black !important;
-  }
-  .circle-of-fifths div {
-    color: black !important;
-  }
   .svg-container polyline, .svg-container use {
-    stroke: black !important;
-    fill: black !important;
+    stroke: var(--fgColor-default) !important;
+    fill: var(--fgColor-default) !important;
+  }
+  .notes-container .note-name {
+    color: var(--fgColor-default);
+  }
+  :root {
+    --cof-line: #7c788f;
   }
 }
 
