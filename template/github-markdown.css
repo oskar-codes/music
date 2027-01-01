@@ -1377,6 +1377,22 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   --cof-line: #4f4c5e;
 }
 
+/* Foldable parts in the table of contents. The line and the spacing are on the summary,
+   because the GitHub styles above remove the line of headings inside a summary. */
+.markdown-body .toc details {
+  margin-bottom: 0;
+}
+
+.markdown-body .toc summary {
+  margin-top: var(--base-size-24);
+  padding-bottom: .45em;
+  border-bottom: 1px solid var(--borderColor-muted);
+}
+
+.markdown-body .toc summary h2 {
+  margin: 0;
+}
+
 .outlined {
   color: var(--piano-highlight-color)
 }

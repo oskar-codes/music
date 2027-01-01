@@ -130,11 +130,17 @@ const renderChapter = ({ name, title, headings }) =>
 
 const toc = parts.map((part, i) => {
   const partChapters = chapters.filter(({ name }) => part.chapters.includes(name));
-  return `<h2>Part ${i + 1}: ${part.part}</h2>\n${partChapters.map(renderChapter).join('\n')}`;
+  return `
+  <details ${i === 0 ? 'open' : ''}>
+    <summary>
+      <h2>Part ${i + 1}: ${part.part}</h2>
+    </summary>
+    ${partChapters.map(renderChapter).join('\n')}
+  </details>`;
 }).join('\n');
 
 const index = pages.get('index.html');
-index.html = index.html.replace('<div class="toc"></div>', () => toc);
+index.html = index.html.replace('<div class="toc"></div>', () => `<div class="toc">${toc}</div>`);
 
 for (const { path, html } of pages.values()) {
   writeFileSync(join(outDir, path), html);

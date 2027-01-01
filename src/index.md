@@ -8,6 +8,6 @@ You'll notice that this site does not contain anything about rhythm, and that's 
 
 # Table of contents
 
-<div class="toc"></div>
 
 ## [Glossary](glossary/index.md)
+<div class="toc"></div>
