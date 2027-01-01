@@ -142,7 +142,7 @@
         blockquote.outerHTML = `
           <div class="circle-of-fifths" data-width="${width}">
             <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="#555264" stroke-width="2"/>
+              <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="var(--cof-line)" stroke-width="2"/>
               ${
                 // Separators between notes
                 showSeparators ? `
@@ -154,7 +154,7 @@
                       const y1 = cy + (radius + 40) * Math.sin(angle);
                       const x2 = cx - (radius + 40) * Math.cos(angle);
                       const y2 = cy - (radius + 40) * Math.sin(angle);
-                      return `<line stroke-linecap="round" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#4f4c5e" stroke-width="2"/>`;
+                      return `<line stroke-linecap="round" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--cof-line)" stroke-width="2"/>`;
                     }).join('')
                   }
                 </g>
@@ -278,7 +278,9 @@
       for (const figure of document.querySelectorAll('.piano, .circle-of-fifths')) {
         const { paddingLeft, paddingRight } = getComputedStyle(figure.parentElement);
         const available = figure.parentElement.clientWidth - parseFloat(paddingLeft) - parseFloat(paddingRight);
-        figure.style.zoom = Math.min(1, available / figure.dataset.width);
+        const zoom = Math.min(1, available / figure.dataset.width);
+        figure.style.zoom = zoom;
+        figure.style.setProperty('--figure-zoom', zoom);
       }
     },
 

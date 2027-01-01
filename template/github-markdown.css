@@ -1374,6 +1374,7 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
 :root {
   --piano-highlight-color: #78cbcbff;
   --piano-secondary-highlight-color: #8fe276ff;
+  --cof-line: #4f4c5e;
 }
 
 .outlined {
@@ -1430,7 +1431,7 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   position: absolute;
   margin-top: 3px;
   text-align: center;
-  color: white;
+  color: var(--fgColor-default);
 }
 
 .circle-of-fifths .highlighted-note {
@@ -1442,8 +1443,8 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
 }
 
 .svg-container polyline, .svg-container use {
-  stroke: white !important;
-  fill: white !important;
+  stroke: var(--fgColor-default) !important;
+  fill: var(--fgColor-default) !important;
 }
 
 .keys-container {
@@ -1482,18 +1483,15 @@ nav.bottom-bar > div {
 }
 
 @media (prefers-color-scheme: light) {
-  .circle-of-fifths circle {
-    stroke: black !important;
-  }
-  .circle-of-fifths line {
-    stroke: black !important;
-  }
-  .circle-of-fifths div {
-    color: black !important;
-  }
   .svg-container polyline, .svg-container use {
-    stroke: black !important;
-    fill: black !important;
+    stroke: var(--fgColor-default) !important;
+    fill: var(--fgColor-default) !important;
+  }
+  .notes-container .note-name {
+    color: var(--fgColor-default);
+  }
+  :root {
+    --cof-line: #7c788f;
   }
 }
 
