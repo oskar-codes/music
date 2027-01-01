@@ -1399,6 +1399,32 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   text-align: center;
 }
 
+.play-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 14px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--borderColor-default);
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: calc(-1 * var(--base-size-16));
+  /* Keep the button easy to tap when the figure is shrunk */
+  zoom: calc(1 / var(--figure-zoom, 1));
+}
+
+.play-button:hover {
+  border-color: var(--fgColor-muted);
+}
+
+/* Key being played */
+.piano li.playing {
+  filter: brightness(0.7);
+}
+
 .piano li::after {
   content: attr(data-note-name);
   position: absolute;
