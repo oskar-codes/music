@@ -8,6 +8,8 @@ You'll notice that this site does not contain anything about rhythm, and that's 
 
 # Table of contents
 
-
-## [Glossary](glossary/index.md)
 <div class="toc"></div>
+
+<p style="margin-top: var(--base-size-16)">
+Looking for a specific term? See the <a href="glossary/index.md">glossary</a>.
+</p>

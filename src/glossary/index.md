@@ -1,6 +1,5 @@
 # Glossary
 
-<div class="glossary"></div>
+[$\leftarrow$ Front page](../index.md)
 
-> [!CENTER]
-> Back to the [front-page](../index.md).
+<div class="glossary"></div>

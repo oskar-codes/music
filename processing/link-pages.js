@@ -116,7 +116,7 @@ chapters.forEach(({ page }, i) => {
   const nav = `
 <nav class="bottom-bar">
   <div>${previous ? `<a href="../${previous.name}/">$\\leftarrow$ ${previous.title}</a>` : ''}</div>
-  <div><a href="../">Front page</a></div>
+  <div><a href="../">Front page</a> · <a href="../glossary/">Glossary</a></div>
   <div>${next ? `<a href="../${next.name}/">${next.title} $\\rightarrow$</a>` : ''}</div>
 </nav>
 `;
