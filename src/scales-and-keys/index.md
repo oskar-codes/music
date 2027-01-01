@@ -43,7 +43,7 @@ This results in the intervals: $\text{W}-\text{H}-\text{W}-\text{W}-\text{H}-\te
 > {"startNote": "F3", "octaves": 2, "displayNoteNames": true, "useFlats": true, "label": "The $\\\text{C}$ harmonic minor scale", "highlightedNotes": ["C4", "D4", "D#4", "F4", "G4", "G#4", "B4", "C5"], "play": "arpeggio"}
 
 ## The melodic minor scale
-The melodic minor scale is the same as the harmonic minor scale, but with an additional raised sixth scale degree. In $\text{C}$ harmonic minor, the sixth is $\text{A}\flat$, whereas in $\text{C}$ melodic minor, the sixth is $\text{A}$.
+The melodic minor scale[^1] is the same as the harmonic minor scale, but with an additional raised sixth scale degree. In $\text{C}$ harmonic minor, the sixth is $\text{A}\flat$, whereas in $\text{C}$ melodic minor, the sixth is $\text{A}$.
 
 This results in the intervals: $\text{W}-\text{H}-\text{W}-\text{W}-\text{W}-\text{W}-\text{H}$.
 
@@ -70,7 +70,7 @@ You'll notice that the $\text{A}$ minor pentatonic scale contains the same notes
 
 ## Important terminology
 ### Diatonic scales
-A _diatonic scale_ is a seven-note scale that contains five whole steps and two half steps, in which the two half steps are separated from each other by either two or three whole steps (i.e. they are maximally separated). The major scale and natural minor scale are diatonic scales. This is explained in detail [later](../modes/index.md), but all modes of the major scale are also diatonic.
+A _diatonic scale_ is a seven-note scale that contains five whole steps and two half steps, in which the two half steps are separated from each other by either two or three whole steps (i.e. they are maximally separated[^2]). The major scale and natural minor scale are diatonic scales. This is explained in detail [later](../modes/index.md), but all modes of the major scale are also diatonic.
 
 ### Scale degrees
 A scale _degree_ is the position of a note on the scale relative to the tonic, i.e. it is the number given to a step of the scale. It can be written using Arabic numerals or Roman numerals. For example we may say that in the $\text{E}\flat$ major scale, $\text{E}\flat$ is the $\text{I}$, or $\text{A}\flat$ is the $\text{IV}$. Notes outside the scale can also be denoted this way using flats or sharps: $\text{A}$ is the $\flat\text{V}$ ("flat five") or the $\sharp\text{IV}$ ("sharp four").
@@ -80,3 +80,6 @@ It is important to distinguish _keys_ from scales. A scale does not necessarily 
 
 ### Key signatures
 A _key signature_ is a set of sharps or flats that indicate the key of a piece of music. For example the key signature of $\text{E}\flat$ major contains three flats: $\text{B}\flat$, $\text{E}\flat$ and $\text{A}\flat$. $\text{C}$ major is the only major key with no sharps or flats in its key signature.
+
+[^1]: In classical music, this scale usually descends as the natural minor scale, but not in Jazz. See https://en.wikipedia.org/wiki/Jazz_minor_scale
+[^2]: https://en.wikipedia.org/wiki/Maximal_evenness

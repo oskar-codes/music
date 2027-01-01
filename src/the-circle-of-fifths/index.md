@@ -4,7 +4,7 @@
 The _circle of fifths_ is a visual representation of the relationships between the 12 notes of the chromatic scale. It relates intervals, chords, and key signatures and is the foundation for understanding harmony. Practically, it can provide explanations as to why some intervals may sound dissonant, why some set of notes may sound "good" together, or how "bright" or "dark" a scale may feel.
 
 ## Structure
-The circle of fifths places the 12 chromatic notes in a circle, starting on $\text{C}$, to the fifth above, which is $\text{G}$, to the fifth of $\text{G}$ which is $\text{D}$ and repeats this until it reaches back to $\text{C}$. This results in the following notes: $\text{C}$ → $\text{G}$ → $\text{D}$ → $\text{A}$ → $\text{E}$ → $\text{B}$ → $\text{G}\flat$ → $\text{D}\flat$ → $\text{A}\flat$ → $\text{E}\flat$ → $\text{B}\flat$ → $\text{F}$ → $\text{C}$. Going up a fifth means going up 7 semitones, and since 7 and 12 are coprime, repeatedly adding 7 modulo 12 will cycle through all 12 notes before returning to the starting note. Notice also that going counter-clockwise moves by fourths, as a fourth is the inverse interval of a fifth.
+The circle of fifths places the 12 chromatic notes in a circle, starting on $\text{C}$, to the fifth above, which is $\text{G}$, to the fifth of $\text{G}$ which is $\text{D}$ and repeats this until it reaches back to $\text{C}$. This results in the following notes: $\text{C}$ → $\text{G}$ → $\text{D}$ → $\text{A}$ → $\text{E}$ → $\text{B}$ → $\text{G}\flat$ → $\text{D}\flat$ → $\text{A}\flat$ → $\text{E}\flat$ → $\text{B}\flat$ → $\text{F}$ → $\text{C}$. Going up a fifth means going up 7 semitones, and since 7 and 12 are coprime[^1], repeatedly adding 7 modulo 12 will cycle through all 12 notes before returning to the starting note. Notice also that going counter-clockwise moves by fourths, as a fourth is the inverse interval of a fifth.
 
 When the 12 notes are placed on a circle, it looks like this:
 
@@ -26,7 +26,7 @@ Now let's add to the circle the relative minor tonics of each major tonic. As se
 
 The highlighted notes in blue form the $\text{A}$ minor scale, which is the relative minor of $\text{C}$ major, highlighted in green. Notice how the minor scale is offset by three degrees.
 
-Conceptually, the circle of fifths can be used to determine which notes sound consonant together. Notes that are close to each other on the circle will tend to sound good together, while notes that are far apart will tend to sound dissonant. The pentatonic scale makes use of this and removes from the major scale the two notes that are the furthest apart: $\text{F}$ and $\text{B}$ in the case of $\text{C}$ major as shown below. Note that these are on opposite sides of the circle, and form a tritone which is considered the most dissonant interval. This enables the pentatonic scale to sound "smoother" and without tension. Below is shown the $\text{C}$ major pentatonic scale.
+Conceptually, the circle of fifths can be used to determine which notes sound consonant[^2] together. Notes that are close to each other on the circle will tend to sound good together, while notes that are far apart will tend to sound dissonant. The pentatonic scale makes use of this and removes from the major scale the two notes that are the furthest apart: $\text{F}$ and $\text{B}$ in the case of $\text{C}$ major as shown below. Note that these are on opposite sides of the circle, and form a tritone which is considered the most dissonant interval. This enables the pentatonic scale to sound "smoother" and without tension. Below is shown the $\text{C}$ major pentatonic scale.
 
 > [!COF]
 > { "highlightedNotes": [0, 1, 2, 3, 4], "connectingLines": [[5, 11]] }
@@ -37,7 +37,7 @@ Consider each scale degree of a major scale and the quality of the chord formed 
 > [!TIP]
 > This is often used in melodies, where for each underlying chord, the melody uses notes from the corresponding pentatonic scale, ensuring the melody always sounds "good" by effectively removing the largest intervals and thus the most dissonant ones. This provides a solid starting point to improvisation or melody writing, but can sound "boring" if overused, as it removes much of the tension and release that comes from dissonance and resolution.
 > 
-> Jazz pianists also often play what's referred to as _outside_ lines. Outside in this context simply means using the non-highlighted notes as basis for melody, chords or scales.
+> Jazz pianists also often play what's referred to as _outside_ lines[^3]. Outside in this context simply means using the non-highlighted notes as basis for melody, chords or scales.
 
 ### Key signatures
 Interesting patterns also emerge when looking at key signatures. Starting from $\text{C}$, the only key signature with no accidentals, each clockwise step adds a sharp to the key signature, while each counter-clockwise step adds a flat. For example, $\text{C}$ major has no sharps or flats, $\text{G}$ major has 1 sharp, $\text{D}$ major has 2 sharps, and so on. Conversely, $\text{F}$ major has 1 flat, $\text{B}\flat$ major has 2 flats, and so on. This pattern continues until all 7 possible sharps or flats are reached.
@@ -86,7 +86,22 @@ This also happens to be true about the $\text{D}\flat$ and $\text{B}$ scale. $\t
 > This pattern of increasing sharps/flats is often used in music for key changes, e.g. songs will often move from let's say $\text{C}$ major to $\text{F}$ major as they are next to each other on the circle of fifths and thus only differ by one sharpened or flattened note.
 
 ### Intervals
+Combining two notes on the circle of fifths to form an interval provides insight on its consonance, as mentioned before. Two notes exactly opposite to each other form a tritone, the most dissonant interval. Moving one note closer, the interval becomes a minor second, i.e. a half-step.
+
+<div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
+  <blockquote>
+    [!COF]
+    { "width": 350, "height": 350, "highlightedNotes": [0, 6], "connectingLines": [[0, 6]], "label": "$\\text{C}$ and $\\text{F}\\sharp$ form a tritone" }
+  </blockquote>
+
+  <blockquote>
+    [!COF]
+    { "width": 350, "height": 350, "highlightedNotes": [0, 5, 7], "connectingLines": [[0, 5], [0, 7]], "label": "both the $\\text{C} - \\text{B}$ and $\\text{C} - \\text{D}\\flat$ intervals form a semitone."}
+  </blockquote>
+</div>
 
 ### Chords
 
-
+[^1]: https://en.wikipedia.org/wiki/Coprime_integers
+[^2]: https://en.wikipedia.org/wiki/Consonance_and_dissonance
+[^3]: https://en.wikipedia.org/wiki/Outside_(jazz)
