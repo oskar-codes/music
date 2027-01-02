@@ -4,7 +4,7 @@
 The _circle of fifths_ is a visual representation of the relationships between the 12 notes of the chromatic scale. It relates intervals, chords, and key signatures and is the foundation for understanding harmony. Practically, it can provide explanations as to why some intervals may sound dissonant, why some set of notes may sound "good" together, or how "bright" or "dark" a scale may feel.
 
 ## Structure
-The circle of fifths places the 12 chromatic notes in a circle, starting on $\text{C}$, to the fifth above, which is $\text{G}$, to the fifth of $\text{G}$ which is $\text{D}$ and repeats this until it reaches back to $\text{C}$. This results in the following notes: $\text{C}$ → $\text{G}$ → $\text{D}$ → $\text{A}$ → $\text{E}$ → $\text{B}$ → $\text{G}\flat$ → $\text{D}\flat$ → $\text{A}\flat$ → $\text{E}\flat$ → $\text{B}\flat$ → $\text{F}$ → $\text{C}$. Going up a fifth means going up 7 semitones, and since 7 and 12 are coprime[^1], repeatedly adding 7 modulo 12 will cycle through all 12 notes before returning to the starting note. Notice also that going counter-clockwise moves by fourths, as a fourth is the inverse interval of a fifth.
+The circle of fifths places the 12 chromatic notes in a circle, starting on $\text{C}$, to the fifth above, which is $\text{G}$, to the fifth of $\text{G}$ which is $\text{D}$ and repeats this until it reaches back to $\text{C}$. This results in the following notes: $\text{C}$ → $\text{G}$ → $\text{D}$ → $\text{A}$ → $\text{E}$ → $\text{B}$ → $\text{G}\flat$ → $\text{D}\flat$ → $\text{A}\flat$ → $\text{E}\flat$ → $\text{B}\flat$ → $\text{F}$ → $\text{C}$. Going up a fifth means going up 7 semitones, and since 7 and 12 are coprime[^coprime], repeatedly adding 7 modulo 12 will cycle through all 12 notes before returning to the starting note. Notice also that going counter-clockwise moves by fourths, as a fourth is the inverse interval of a fifth.
 
 When the 12 notes are placed on a circle, it looks like this:
 
@@ -35,9 +35,9 @@ Consider each scale degree of a major scale and the quality of the chord formed 
 
 
 > [!TIP]
-> This is often used in melodies, where for each underlying chord, the melody uses notes from the corresponding pentatonic scale, ensuring the melody always sounds "good" by effectively removing the largest intervals and thus the most dissonant ones. This provides a solid starting point to improvisation or melody writing, but can sound "boring" if overused, as it removes much of the tension and release that comes from dissonance and resolution.
+> This is often used in melodies, where for each underlying chord, the melody uses notes from the corresponding pentatonic scale, ensuring the melody always sounds "good" by effectively removing the semitone and tritone intervals: the most dissonant ones. This provides a solid starting point to improvisation or melody writing, but can sound "boring" if overused, as it removes much of the tension and release that comes from dissonance and resolution.
 > 
-> Jazz pianists also often play what's referred to as _outside_ lines[^3]. Outside in this context simply means using the non-highlighted notes as basis for melody, chords or scales.
+> Jazz pianists also often play what's referred to as _outside_ lines[^outside]. Outside in this context simply means using the non-highlighted notes as basis for melody, chords or scales.
 
 ### Key signatures
 Interesting patterns also emerge when looking at key signatures. Starting from $\text{C}$, the only key signature with no accidentals, each clockwise step adds a sharp to the key signature, while each counter-clockwise step adds a flat. For example, $\text{C}$ major has no sharps or flats, $\text{G}$ major has 1 sharp, $\text{D}$ major has 2 sharps, and so on. Conversely, $\text{F}$ major has 1 flat, $\text{B}\flat$ major has 2 flats, and so on. This pattern continues until all 7 possible sharps or flats are reached.
@@ -53,7 +53,7 @@ Observe how the key signatures change as you move around the circle. Starting on
 
   <blockquote>
     [!CENTER]
-    Both these key signatures are enharmonically equivalent, i.e. they represent the same diatonic scale. We call the one on the left $\text{F}\sharp$ major and the one on the right $\text{G}\flat$ major.
+    These two key signatures are enharmonically equivalent, i.e. they represent the same diatonic scale. We call the one on the left $\text{F}\sharp$ major and the one on the right $\text{G}\flat$ major.
   </blockquote>
 </div>
 
@@ -102,6 +102,6 @@ Combining two notes on the circle of fifths to form an interval provides insight
 
 ### Chords
 
-[^1]: https://en.wikipedia.org/wiki/Coprime_integers
-[^2]: https://en.wikipedia.org/wiki/Consonance_and_dissonance
-[^3]: https://en.wikipedia.org/wiki/Outside_(jazz)
+[^coprime]: https://en.wikipedia.org/wiki/Coprime_integers
+[^consonance]: https://en.wikipedia.org/wiki/Consonance_and_dissonance
+[^outside]: https://en.wikipedia.org/wiki/Outside_(jazz)
