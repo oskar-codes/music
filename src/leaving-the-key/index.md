@@ -6,6 +6,8 @@
 
 ## The backdoor progression
 
+## Negative harmony
+
 ## Chromatic mediants
 
 ## Modulation
