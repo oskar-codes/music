@@ -73,56 +73,56 @@ Below are all the intervals within an octave, and their corresponding inversions
   </thead>
   <tbody>
     <tr>
-      <td class="outlined">Perfect unison</td>
-      <td class="outlined-secondary">Octave</td>
+      <td class="text-primary">Perfect unison</td>
+      <td class="text-secondary">Octave</td>
     </tr>
     <tr>
-      <td class="outlined">Minor second</td>
-      <td class="outlined-secondary">Major seventh</td>
+      <td class="text-primary">Minor second</td>
+      <td class="text-secondary">Major seventh</td>
     </tr>
     <tr>
-      <td class="outlined">Major second</td>
-      <td class="outlined-secondary">Minor seventh</td>
+      <td class="text-primary">Major second</td>
+      <td class="text-secondary">Minor seventh</td>
     </tr>
     <tr>
-      <td class="outlined">Minor third</td>
-      <td class="outlined-secondary">Major sixth</td>
+      <td class="text-primary">Minor third</td>
+      <td class="text-secondary">Major sixth</td>
     </tr>
     <tr>
-      <td class="outlined">Major third</td>
-      <td class="outlined-secondary">Minor sixth</td>
+      <td class="text-primary">Major third</td>
+      <td class="text-secondary">Minor sixth</td>
     </tr>
     <tr>
-      <td class="outlined">Perfect fourth</td>
-      <td class="outlined-secondary">Perfect fifth</td>
+      <td class="text-primary">Perfect fourth</td>
+      <td class="text-secondary">Perfect fifth</td>
     </tr>
     <tr>
       <td>Tritone</td>
       <td>Tritone</td>
     </tr>
     <tr>
-      <td class="outlined-secondary">Perfect fifth</td>
-      <td class="outlined">Perfect fourth</td>
+      <td class="text-secondary">Perfect fifth</td>
+      <td class="text-primary">Perfect fourth</td>
     </tr>
     <tr>
-      <td class="outlined-secondary">Minor sixth</td>
-      <td class="outlined">Major third</td>
+      <td class="text-secondary">Minor sixth</td>
+      <td class="text-primary">Major third</td>
     </tr>
     <tr>
-      <td class="outlined-secondary">Major sixth</td>
-      <td class="outlined">Minor third</td>
+      <td class="text-secondary">Major sixth</td>
+      <td class="text-primary">Minor third</td>
     </tr>
     <tr>
-      <td class="outlined-secondary">Minor seventh</td>
-      <td class="outlined">Major second</td>
+      <td class="text-secondary">Minor seventh</td>
+      <td class="text-primary">Major second</td>
     </tr>
     <tr>
-      <td class="outlined-secondary">Major seventh</td>
-      <td class="outlined">Minor second</td>
+      <td class="text-secondary">Major seventh</td>
+      <td class="text-primary">Minor second</td>
     </tr>
     <tr>
-      <td class="outlined-secondary">Octave</td>
-      <td class="outlined">Perfect unison</td>
+      <td class="text-secondary">Octave</td>
+      <td class="text-primary">Perfect unison</td>
     </tr>
   </tbody>
 </table>
