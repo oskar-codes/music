@@ -1,4 +1,7 @@
 # Seventh chords in the melodic minor scale
+
+[$\leftarrow$ Chords](../../chords/index.md#seventh-chords-in-scales)
+
 Below are shown each seventh chord in the melodic minor scale, using $\text{C}$ as the tonic. For reference, the $\text{C}$ melodic minor scale is also shown.
 
 > [!PIANO]

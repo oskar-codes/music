@@ -1,4 +1,7 @@
 # Intervals
+
+[$\leftarrow$ Notes and intervals](../notes-and-intervals/index.md#intervals)
+
 Below are all the intervals between $\text{C}$ and the 12 notes.
 
 <div style="display: flex; flex-wrap: wrap;">

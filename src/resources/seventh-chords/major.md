@@ -1,4 +1,7 @@
 # Seventh chords in the major scale
+
+[$\leftarrow$ Chords](../../chords/index.md#seventh-chords-in-scales)
+
 Below are shown each seventh chord in the major scale, using $\text{C}$ as the tonic.
 
 > [!PIANO]
