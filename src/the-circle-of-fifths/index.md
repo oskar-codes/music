@@ -21,14 +21,14 @@ An important thing to know is that twelve pure fifths (one turn around the circl
 For the moment, the above arrangement doesn't look like much, but observe what happens if we highlight all notes of the $\text{C}$ major scale.
 
 > [!COF]
-> { "highlightedNotes": [11, 0, 1, 2, 3, 4, 5] }
+> { "groups": [{ "color": "secondary", "notes": [11, 0, 1, 2, 3, 4, 5] }] }
 
 The highlighted notes form a contiguous section of the circle. This is true for any diatonic scale: all notes of a diatonic scale will always form a contiguous section of 7 notes on the circle of fifths. If we consider the qualities of the chords formed on each scale degree, we get the following pattern, going clockwise: major → major → major → minor → minor → minor → diminished.
 
 Now let's add to the circle the relative minor tonics of each major tonic. As seen previously, the tonic of minor scale is always located 3 semitones below the tonic of its relative major scale. Thus, adding them results in this:
 
 > [!COF]
-> { "highlightedNotes": [11, 0, 1, 2, 3, 4, 5], "showRelativeMinors": true, "highlightedRelativeMinors": [0, 1, 2, 8, 9, 10, 11] }
+> { "showRelativeMinors": true, "groups": [{ "color": "secondary", "notes": [11, 0, 1, 2, 3, 4, 5] }, { "color": "primary", "relativeMinors": [0, 1, 2, 8, 9, 10, 11] }] }
 
 The highlighted notes in blue form the $\text{A}$ minor scale, which is the relative minor of $\text{C}$ major, highlighted in green. Notice how the minor scale is offset by three degrees.
 
@@ -37,7 +37,7 @@ Conceptually, the circle of fifths can be used to analyze which notes might soun
 The pentatonic scale utilizes this insight and removes from the major scale the two notes that are the furthest apart: $\text{F}$ and $\text{B}$ in the case of $\text{C}$ major as shown below. Note that these are on opposite sides of the circle, and form a tritone which is considered the most dissonant interval. This enables the pentatonic scale to sound "smoother" and without tension. Below is shown the $\text{C}$ major pentatonic scale.
 
 > [!COF]
-> { "highlightedNotes": [0, 1, 2, 3, 4], "connectingLines": [[5, 11]], "label": "The highlighted notes form $\\\text{C}$ major pentatonic, and the extremities $\\\text{F}$ and $\\\text{B}$ are removed as they are separated by a tritone." }
+> { "groups": [{ "color": "secondary", "notes": [0, 1, 2, 3, 4], "lines": [[5, 11]] }], "label": "The highlighted notes form $\\\text{C}$ major pentatonic, and the extremities $\\\text{F}$ and $\\\text{B}$ are removed as they are separated by a tritone." }
 
 Consider each scale degree of a major scale and the quality of the chord formed on it. With the exception of diminished (seventh scale degree), if we construct each corresponding major or minor pentatonic scale, it will be contained in the overall (non-pentatonic) scale. For example, consider $\text{C}$ major. The three $\text{F}$, $\text{C}$, and $\text{G}$ major pentatonic scales are all contained in it. Logically, their relative minors $\text{D}$, $\text{A}$, and $\text{E}$ minor pentatonic are thus also in $\text{C}$ major. This makes sense as a block of 5 notes fits inside a block of 7 notes in exactly 3 positions. Adding the relative minors, we thus have 6 pentatonic scales in a major scale (or any diatonic scale).
 
@@ -59,12 +59,12 @@ Let's take a look back at the neighbouring $\text{C}$ and $\text{G}$ major scale
 <div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
   <blockquote>
     [!COF]
-    { "width": 350, "height": 350, "highlightedNotes": [11, 0, 1, 2, 3, 4, 5], "label": "$\\text{C}$ major" }
+    { "width": 350, "height": 350, "groups": [{ "color": "secondary", "notes": [11, 0, 1, 2, 3, 4, 5] }], "label": "$\\text{C}$ major" }
   </blockquote>
 
   <blockquote>
     [!COF]
-    { "width": 350, "height": 350, "highlightedNotes": [0, 1, 2, 3, 4, 5, 6], "label": "$\\text{G}$ major" }
+    { "width": 350, "height": 350, "groups": [{ "color": "secondary", "notes": [0, 1, 2, 3, 4, 5, 6] }], "label": "$\\text{G}$ major" }
   </blockquote>
 </div>
 
@@ -116,12 +116,12 @@ Combining two notes on the circle of fifths to form an interval provides insight
 <div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
   <blockquote>
     [!COF]
-    { "width": 350, "height": 350, "highlightedNotes": [0, 6], "connectingLines": [[0, 6]], "label": "$\\text{C}$ and $\\text{F}\\sharp$ form a tritone" }
+    { "width": 350, "height": 350, "groups": [{ "color": "neutral", "notes": [6], "linesFrom": 0 }], "label": "$\\text{C}$ and $\\text{F}\\sharp$ form a tritone" }
   </blockquote>
 
   <blockquote>
     [!COF]
-    { "width": 350, "height": 350, "highlightedNotes": [0, 5, 7], "connectingLines": [[0, 5], [0, 7]], "label": "both the $\\text{C} - \\text{B}$ and $\\text{C} - \\text{D}\\flat$ intervals form a semitone."}
+    { "width": 350, "height": 350, "groups": [{ "color": "tertiary", "notes": [7], "linesFrom": 0 }, { "color": "primary", "notes": [5], "linesFrom": 0 }], "label": "$\\text{C} - \\text{D}\\flat$: minor second, $\\text{C} - \\text{B}$: major seventh"}
   </blockquote>
 </div>
 
