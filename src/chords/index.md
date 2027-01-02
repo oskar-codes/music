@@ -99,6 +99,20 @@ The following table shows the quality of the triad formed at each scale degree i
 ## Seventh chords
 _Tetrads_ are chords with four notes. _Tertian_ chords are chords formed with thirds, such as triads. _Seventh chords_ are tertian tetrads, i.e. four-note chords formed with thirds. They can be seen as triads with an additional fourth note placed a third above the fifth; the seventh.
 
+Placing a major or minor third on top of each of the four triads gives seven possible seventh chords:
+
+| Seventh chord       | Triad      | Seventh: interval from fifth | Seventh: interval from root      |
+|---------------------|------------|------------------------------|----------------------------------|
+| **Major 7th**       | Major      | Major third (4 semitones)    | Major seventh (11 semitones)     |
+| **Dominant 7th**    | Major      | Minor third (3 semitones)    | Minor seventh (10 semitones)     |
+| **Minor major 7th** | Minor      | Major third (4 semitones)    | Major seventh (11 semitones)     |
+| **Minor 7th**       | Minor      | Minor third (3 semitones)    | Minor seventh (10 semitones)     |
+| **Half-diminished** | Diminished | Major third (4 semitones)    | Minor seventh (10 semitones)     |
+| **Fully-diminished**| Diminished | Minor third (3 semitones)    | Diminished seventh (9 semitones) |
+| **Augmented major 7th** | Augmented | Minor third (3 semitones) | Major seventh (11 semitones)     |
+
+There is no eighth one, because a major third on top of an augmented triad leads back to the root, an octave higher.
+
 Below are the most common seventh chords, with $\text{C}$ as root note.
 
 <div style="display: flex; flex-wrap: wrap;">
