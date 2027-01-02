@@ -1419,6 +1419,11 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   align-items: center;
 }
 
+.markdown-body .last-updated {
+  color: var(--fgColor-muted);
+  font-size: 12px;
+}
+
 .figure-label {
   color: var(--fgColor-muted);
   text-align: center;
