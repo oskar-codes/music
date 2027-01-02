@@ -212,14 +212,39 @@
           width = 500,
           height = 500,
           noteRadius = 30,
-          highlightedNotes = [],
-          highlightedRelativeMinors = [],
           showSeparators = true,
           showRelativeMinors = false,
-          connectingLines = [],
+          groups = [],
+          interactive = false, // Click a label of the legend to dim the other groups
           showKeySignatures = false,
           label = ""
         } = dataText ? JSON.parse(dataText) : {};
+
+        const colors = {
+          primary: 'var(--piano-highlight-color)',
+          secondary: 'var(--piano-secondary-highlight-color)',
+          tertiary: 'var(--piano-tertiary-highlight-color)',
+          neutral: 'var(--fgColor-default)'
+        };
+
+        // Each group colors notes, relative minors and lines. Lines are pairs of notes (lines),
+        // and/or go from one note to all notes of the group (linesFrom). Labels are shown as a legend.
+        const noteStyles = {};
+        const relativeMinorStyles = {};
+        const allLines = [];
+        let legend = '';
+        groups.forEach(({ color, label, notes = [], relativeMinors = [], lines = [], linesFrom }, group) => {
+          const style = { color: colors[color], group };
+          for (const note of notes) noteStyles[note] = style;
+          for (const note of relativeMinors) relativeMinorStyles[note] = style;
+          const pairs = linesFrom === undefined ? lines : [...lines, ...notes.map(note => [linesFrom, note])];
+          for (const [from, to] of pairs) allLines.push({ from, to, ...style });
+          if (label) {
+            legend += interactive
+              ? `<button type="button" class="text-${color}" data-group="${group}" aria-pressed="false">${label}</button>`
+              : `<span class="text-${color}">${label}</span>`;
+          }
+        });
 
         const cx = width / 2;
         const cy = height / 2;
@@ -264,8 +289,7 @@
               <g stroke="white" stroke-width="2">
                 ${
                   // Lines connecting pairs of notes
-                  connectingLines.map(pair => {
-                    const [from, to] = pair;
+                  allLines.map(({ from, to, color, group }) => {
                     const angleFrom = (from / 12) * 2 * Math.PI - Math.PI / 2;
                     const angleTo = (to / 12) * 2 * Math.PI - Math.PI / 2;
 
@@ -278,7 +302,7 @@
                     const offsetX = 20 * Math.cos(lineAngle);
                     const offsetY = 20 * Math.sin(lineAngle);
 
-                    return `<line stroke-linecap="round" style="border-radius: 3px;" stroke-width="3" stroke="var(--piano-secondary-highlight-color)" x1="${x1 + offsetX}" y1="${y1 + offsetY}" x2="${x2 - offsetX}" y2="${y2 - offsetY}"/>`;
+                    return `<line data-group="${group}" stroke-linecap="round" style="border-radius: 3px;" stroke-width="3" stroke="${color}" x1="${x1 + offsetX}" y1="${y1 + offsetY}" x2="${x2 - offsetX}" y2="${y2 - offsetY}"/>`;
                   }).join('')
                 }
               </g>
@@ -304,7 +328,6 @@
                     const baseNote = noteName.replace('#', '').replace('b', '');
                     note = `\\text{${baseNote}}${modifier}`;
                   }
-                  const isHighlighted = highlightedNotes.includes(i);
 
                   // Compute font size based on the size of the circle
                   const normalFontSize = Math.max(16, Math.min(24, radius / 10));
@@ -329,17 +352,16 @@
                       const relBaseNote = relNoteName.replace('#', '').replace('flat', '');
                       relNote = `\\text{${relBaseNote}}${relModifier}`;
                     }
-                    const isRelHighlighted = highlightedRelativeMinors.includes(relMinorIndex);
 
                     relativeMinor = `
-                      <div class="note-name ${isRelHighlighted ? 'highlighted-note' : ''}" style="left: ${relX - 30}px; top: ${relY - 20}px; width: 60px; font-size: ${relativeFontSize}px;">
+                      <div class="note-name" data-group="${relativeMinorStyles[relMinorIndex]?.group ?? ''}" style="color: ${relativeMinorStyles[relMinorIndex]?.color ?? ''}; left: ${relX - 30}px; top: ${relY - 20}px; width: 60px; font-size: ${relativeFontSize}px;">
                         $${relNote}$
                       </div>
                     `;
                   }
 
                   return `
-                    <div class="note-name ${isHighlighted ? 'secondary-highlighted-note' : ''}" style="left: ${x - 40}px; top: ${y - 20}px; width: 80px; font-size: ${normalFontSize}px;">
+                    <div class="note-name" data-group="${noteStyles[i]?.group ?? ''}" style="color: ${noteStyles[i]?.color ?? ''}; left: ${x - 40}px; top: ${y - 20}px; width: 80px; font-size: ${normalFontSize}px;">
                       $${note}$
                     </div>
                     ${relativeMinor}
@@ -366,6 +388,7 @@
                 }).join('') : ''
               }
             </div>
+            ${legend ? `<p class="legend">${legend}</p>` : ''}
             ${label ? `<p class="figure-label">${label}</p>` : ''}
           </div>
         `;
@@ -373,6 +396,19 @@
       }
 
 
+    },
+
+    // Dim the other groups of a circle when clicking a label of its legend, and undim them on a second click
+    setInteractiveLegends() {
+      for (const button of document.querySelectorAll('.circle-of-fifths .legend button')) {
+        button.addEventListener('click', () => {
+          const selected = button.getAttribute('aria-pressed') === 'false';
+          for (const element of button.closest('.circle-of-fifths').querySelectorAll('[data-group]:not([data-group=""])')) {
+            element.classList.toggle('dimmed', selected && element.dataset.group !== button.dataset.group);
+            if (element.matches('button')) element.setAttribute('aria-pressed', selected && element === button);
+          }
+        });
+      }
     },
 
     // Shrink the pianos and circles that are wider than the page

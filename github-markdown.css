@@ -1374,6 +1374,11 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
 :root {
   --piano-highlight-color: #78cbcbff;
   --piano-secondary-highlight-color: #8fe276ff;
+  --piano-tertiary-highlight-color: #f0a06a;
+  /* Same colors for text outside of figures, which needs to be darker in light mode */
+  --text-primary-color: var(--piano-highlight-color);
+  --text-secondary-color: var(--piano-secondary-highlight-color);
+  --text-tertiary-color: var(--piano-tertiary-highlight-color);
   --cof-line: #4f4c5e;
 }
 
@@ -1393,12 +1398,16 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   margin: 0;
 }
 
-.outlined {
-  color: var(--piano-highlight-color)
+.text-primary {
+  color: var(--text-primary-color);
 }
 
-.outlined-secondary {
-  color: var(--piano-secondary-highlight-color);
+.text-secondary {
+  color: var(--text-secondary-color);
+}
+
+.text-tertiary {
+  color: var(--text-tertiary-color);
 }
 
 .piano {
@@ -1476,12 +1485,37 @@ from https://github.com/mjbvz/vscode-github-markdown-preview-style/blob/master/d
   color: var(--fgColor-default);
 }
 
-.circle-of-fifths .highlighted-note {
-  color: var(--piano-highlight-color) !important;
+.circle-of-fifths .legend {
+  position: relative; /* Above the key signatures layer, to stay clickable */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 20px;
 }
 
-.circle-of-fifths .secondary-highlighted-note {
-  color: var(--piano-secondary-highlight-color) !important;
+.circle-of-fifths .legend button {
+  padding: 4px 12px;
+  font: inherit;
+  background: transparent;
+  border: 1px solid var(--borderColor-default);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.circle-of-fifths .legend button:hover, .circle-of-fifths .legend button[aria-pressed="true"] {
+  border-color: currentColor;
+}
+
+.circle-of-fifths [data-group] {
+  transition: opacity .2s;
+}
+
+.circle-of-fifths .dimmed {
+  opacity: .15;
+}
+
+.circle-of-fifths .legend .dimmed {
+  opacity: .6;
 }
 
 .svg-container polyline, .svg-container use {
@@ -1534,6 +1568,9 @@ nav.bottom-bar > div {
   }
   :root {
     --cof-line: #7c788f;
+    --text-primary-color: #0b818f;
+    --text-secondary-color: #4b8410;
+    --text-tertiary-color: #b85a1a;
   }
 }
 
