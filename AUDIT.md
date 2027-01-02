@@ -24,7 +24,7 @@ Written on 2026-12-29, and updated as things get fixed. Last update: 2027-01-02.
 ## 1. Fixed
 
 - **Mistakes:** the triad table, the diminished intervals, the three wrong uses of "enharmonically equivalent", the note about scale degrees, the 14 keyboards with sharps instead of flats, and the interval table.
-- **Front page:** it now says that rhythm isn't covered, and no longer says that the order follows your own learning.
+- **Front page:** it now says that rhythm isn't covered, and no longer says that the order follows your own learning. It also shows when the site was last updated, which is filled in automatically at each build.
 - **Language:** the typos, the "e.g." used for "i.e.", and the repeated explanation of F and B in chapter IV.
 - **Circle spelling:** the text and the figure in chapter IV now both use flats.
 - **Website:** pages have a title, and adapt to phones. Keyboards and circles shrink when they are wider than the page.

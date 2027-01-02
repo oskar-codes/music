@@ -161,6 +161,7 @@ And again, opposite to $\text{C}$ we have the tritone: reached clockwise, it is 
 
 ## A note on musical temperaments
 An important thing to know is that twelve pure fifths (one turn around the circle) overshoot seven octaves (staying on the same note), as $\left(\frac32\right)^{12}\approx129.75$ and $\left(\frac21\right)^{7}=128$, which is why we have musical temperaments. For example, equal temperament replaces the $\frac32=1.5$ ratio of the fifth with $2^{7/12}\approx1.4983$, so when we go up 12 fifths, we have $\left(2^{7/12}\right)^{12}=2^7$ which is 7 octaves. It is mathematically impossible for both fifths and octaves to be pure, so every temperament is a compromise, which is why several exist.
+
 [^coprime]: https://en.wikipedia.org/wiki/Coprime_integers
 [^consonance]: https://en.wikipedia.org/wiki/Consonance_and_dissonance
 [^outside]: https://en.wikipedia.org/wiki/Outside_(jazz)

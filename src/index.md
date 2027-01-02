@@ -6,6 +6,8 @@ Note that I am in no way a musical expert and I have no formal education in musi
 
 You'll notice that this site does not contain anything about rhythm, and that's deliberate as I have always kept my focus on harmony and found more interest in it. That might be subject to change one day.
 
+<p class="last-updated"></p>
+
 # Table of contents
 
 <div class="toc"></div>

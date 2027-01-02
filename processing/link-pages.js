@@ -6,6 +6,7 @@
  * - numbers the chapters, following the parts and the order of src/chapters.json
  * - adds the previous/next navigation at the bottom of each chapter
  * - fills <div class="toc"></div> with the table of contents
+ * - fills <p class="last-updated"></p> with the date of the build
  * - warns about broken internal links
  */
 
@@ -141,6 +142,10 @@ const toc = parts.map((part, i) => {
 
 const index = pages.get('index.html');
 index.html = index.html.replace('<div class="toc"></div>', () => `<div class="toc">${toc}</div>`);
+
+// Last updated date
+const today = new Date().toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' });
+index.html = index.html.replace('<p class="last-updated"></p>', () => `<p class="last-updated">Last updated on ${today}</p>`);
 
 for (const { path, html } of pages.values()) {
   writeFileSync(join(outDir, path), html);
